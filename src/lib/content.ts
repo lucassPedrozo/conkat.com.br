@@ -138,3 +138,21 @@ export const SUPPORT = {
   text: 'O Conkat está sendo construído em Joinville para aproximar quem precisa de um serviço de quem sabe fazer. Se você acredita na ideia, pode ajudar o projeto a seguir em frente com qualquer valor, pelo Pix.',
   thanks: 'Obrigado pelo apoio.',
 };
+
+/** Página do anúncio compartilhado pelo app (/anuncio/<id>). */
+export const LISTING_PAGE = {
+  fallbackDescription: 'Anúncio de um profissional no Conkat.',
+  verified: 'Verificado',
+  open: 'Abrir no app',
+  soon: 'O Conkat chega em breve à App Store e ao Google Play. Acompanhe em',
+  home: 'Ir para a página inicial',
+  retry: 'Tentar de novo',
+  gone: {
+    title: 'Este anúncio não está mais no ar.',
+    text: 'O prazo pode ter acabado, ou o prestador pausou ou excluiu o anúncio.',
+  },
+  error: {
+    title: 'Não deu para carregar o anúncio.',
+    text: 'Pode ser um problema passageiro. Tente de novo em instantes.',
+  },
+};
