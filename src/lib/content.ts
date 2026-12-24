@@ -114,11 +114,11 @@ export const FOOTER = {
     { href: '#profissionais', label: 'Para profissionais' },
     { href: '#duvidas', label: 'Dúvidas frequentes' },
   ],
-  // Os links sem endereço não aparecem. Os documentos ainda não existem (ver auditoria).
+  // Os links sem endereço não aparecem.
   links: [
     { href: '/apoie', label: 'Apoie o projeto' },
-    { href: '', label: 'Termos de uso' },
-    { href: '', label: 'Política de privacidade' },
+    { href: '/termos', label: 'Termos de uso' },
+    { href: '/privacidade', label: 'Política de privacidade' },
   ],
   regionTitle: 'Onde funciona',
   regionNote: 'e outras cidades do Norte de Santa Catarina',

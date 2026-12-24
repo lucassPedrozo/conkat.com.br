@@ -2,75 +2,85 @@
 layout: ../layouts/Legal.astro
 title: "Termos de Uso"
 description: "Regras de uso do Conkat para visitantes e prestadores."
-noindex: true
+noindex: false
 ---
 # Termos de Uso do Conkat
 
-*Versão em revisão — vigência a partir de [DATA DE PUBLICAÇÃO]*
+*Em vigor desde 24 de dezembro de 2026*
 
-Ao usar o Conkat você concorda com estes termos. Leia também a [Política de Privacidade](https://conkat.app/privacidade).
+Estes termos são o acordo entre você e o Conkat. Ao usar o aplicativo ou o site, você concorda com eles. Leia também a [Política de Privacidade](https://conkat.app/privacidade).
 
-**Quem somos:** o Conkat é mantido por [NOME COMPLETO], pessoa física, desenvolvedor autônomo em Joinville/SC. Não há empresa (CNPJ) por trás do serviço. **Contato:** contato@conkat.app.
+**Quem somos:** o Conkat é mantido por **Lucas Pedrozo Soares**, pessoa física, desenvolvedor autônomo em Joinville/SC. **Contato:** contato@conkat.app.
 
 ## 1. O que é o Conkat
 
-O Conkat é uma plataforma de **anúncios** de serviços locais. Ele **aproxima** quem procura de quem presta o serviço. **Não é parte** da contratação: não intermedeia pagamentos do serviço, não cobra comissão, não oferece chat nem garante a qualidade, o preço ou a execução do serviço. O combinado é direto entre você e o profissional, por exemplo pelo WhatsApp.
+O Conkat é um espaço de **anúncios** de serviços locais. Ele **aproxima** quem procura de quem presta o serviço. O combinado (preço, prazo, pagamento e garantia) é feito direto entre você e o prestador, por exemplo pelo WhatsApp. O Conkat não participa dessa contratação, não recebe o pagamento do serviço e não cobra comissão.
 
 ## 2. Quem pode usar
 
-- **Visitante:** qualquer pessoa pode buscar, favoritar, avaliar e denunciar anúncios, sem conta.
-- **Prestador:** maiores de 18 anos, com CPF ou CNPJ válido, que criam conta e anunciam. Cada pessoa ou empresa pode ter **uma** conta.
+- **Visitante:** qualquer pessoa pode buscar, salvar favoritos, avaliar e denunciar anúncios, sem conta.
+- **Prestador:** pessoa com 18 anos ou mais, ou empresa, com CPF ou CNPJ válido, que cria conta para anunciar. Cada CPF ou CNPJ pode ter **uma** conta.
 
 ## 3. Conta do prestador
 
-- Os dados do cadastro devem ser verdadeiros e atualizados. Você é responsável pela sua senha e pelo que acontece na conta.
-- Podemos pedir **verificação** do cadastro. Sem ela, o anúncio não vai ao ar.
-- Podemos suspender ou encerrar contas que violem estes termos, com aviso quando possível.
-- Você pode **excluir a conta** a qualquer momento no app (*Conta > Excluir minha conta*).
+- Os dados do cadastro devem ser verdadeiros e atualizados. Guarde bem a sua senha e nos avise se suspeitar que alguém entrou na sua conta.
+- O anúncio só vai ao ar depois que a equipe **verifica** o cadastro.
+- O selo **Verificado** quer dizer que a equipe conferiu o cadastro do prestador. Ele **não é garantia** da qualidade do serviço.
+- Podemos suspender ou encerrar a conta que descumprir estes termos ou a lei. Se você discordar, escreva para contato@conkat.app: o caso será analisado de novo.
+- Você pode **excluir a conta** quando quiser, no app (*Conta > Excluir minha conta*) ou pela [página de exclusão](https://conkat.app/excluir-conta).
 
 ## 4. Anúncios
 
-Você é o único responsável pelo conteúdo que publica (texto, fotos, preços, contatos). É proibido anunciar ou publicar:
+Você responde pelo que publica (texto, fotos, preços e contatos). É proibido anunciar ou publicar:
 
 - serviço ou produto ilegal, ou que exija autorização que você não tem;
-- golpe, fraude, pedido de pagamento antecipado enganoso ou informação falsa;
-- conteúdo ofensivo, discriminatório, sexual explícito ou que viole direitos de terceiros (imagem, marca, autoria);
+- golpe, fraude ou informação falsa;
+- conteúdo ofensivo, discriminatório, sexual explícito ou que viole direitos de outras pessoas, como imagem, marca e autoria;
 - dados pessoais de outras pessoas sem autorização;
-- anúncio duplicado ou que burle os planos.
+- anúncio repetido ou feito para burlar os limites do Conkat.
 
-**Moderação:** todo anúncio é analisado antes de ir ao ar e pode ser recusado, retirado ou removido depois, inclusive após denúncias, com o motivo informado a você. Você concede ao Conkat licença não exclusiva para exibir o conteúdo do anúncio no serviço enquanto ele estiver publicado.
+**Análise:** todo anúncio é analisado antes de ir ao ar. Ele pode ser recusado ou retirado depois, inclusive após denúncia, e você fica sabendo o motivo. Se discordar, escreva para contato@conkat.app.
+
+**Uso do conteúdo:** o que você publica continua sendo seu. Você autoriza o Conkat a exibir o anúncio, sem custo, no aplicativo e no site enquanto ele estiver publicado.
 
 ## 5. Avaliações e denúncias
 
-A avaliação é uma nota de 1 a 5, anônima, uma por aparelho e por anúncio. **Para dar nota abaixo de 3, é preciso escrever um motivo.** O motivo só a equipe vê, não aparece no anúncio e não deve conter dados pessoais de ninguém. A equipe pode invalidar avaliações abusivas, em massa ou com motivo ofensivo, e uma avaliação invalidada deixa de contar na nota média, mesmo que você a envie de novo. Qualquer visitante pode **denunciar** um anúncio; a equipe analisa e decide.
+- A avaliação é uma nota de 1 a 5, sem identificar quem avaliou. Vale uma por aparelho em cada anúncio, e uma nova substitui a anterior.
+- **Para dar nota abaixo de 3, é preciso escrever um motivo.** Só a equipe vê o motivo. Não escreva dados pessoais nele.
+- A equipe pode invalidar avaliação falsa, ofensiva ou feita em massa. Ela deixa de contar na nota média.
+- Qualquer pessoa pode **denunciar** um anúncio no app. Se um conteúdo violar um direito seu, escreva também para contato@conkat.app com o link do anúncio e a explicação. A equipe analisa e retira o que violar a lei ou estes termos.
 
-## 6. Planos, preços e pagamento
+## 6. Publicação e crédito de uso
 
-**A compra de crédito ainda não está disponível no app.** As regras de compra abaixo passam a valer quando ela for liberada.
+**Hoje o Conkat não vende nada.** Não há cobrança em dinheiro para anunciar, e a compra de crédito está desligada.
 
-- O **primeiro anúncio** de cada pessoa ou empresa fica 14 dias no ar sem custo, **uma única vez por CPF ou CNPJ**, mesmo que a conta seja excluída e recriada.
-- Depois, a publicação e o impulsionamento (destaque) são vendidos **por período**, **sem assinatura e sem renovação automática**. O preço de cada plano é mostrado **em reais no app** e é **descontado do seu crédito de uso** quando você confirma a contratação.
-- O crédito é vendido em **pacotes de valor fixo**. Você compra o pacote pela **App Store ou pelo Google Play**, ao preço exibido na loja no momento da compra, e a loja segue as próprias regras de cobrança e reembolso. O Conkat não recebe dados de cartão.
-- Se a loja **reembolsar** a compra de um pacote, o crédito correspondente é retirado da sua conta.
-- O período de publicação **começa a contar na aprovação** do anúncio, não na compra. Se o anúncio for recusado, a publicação paga **continua disponível** para você corrigir e reenviar. Se você arquivar o anúncio **antes** de ele ir ao ar, o valor volta para o seu crédito de uso.
-- **Crédito de uso:** o Conkat usa um saldo em crédito, que você **compra no app** (em pacotes, pela loja do seu aparelho) e gasta em publicação e impulsionamento. O crédito é **apenas crédito de uso dentro do Conkat**: não é dinheiro, **não pode ser sacado, transferido nem trocado**, e **não tem prazo de validade**.
-- O Conkat também pode **conceder crédito** (cortesia ou ajuste), com as mesmas regras do crédito comprado.
-- **Exclusão da conta e crédito:** se você excluir a conta, o crédito que sobrar **é perdido e não é devolvido nem pago em dinheiro**. Use ou confira o seu crédito antes de excluir.
-- O impulsionamento só vale enquanto o anúncio estiver no ar e termina junto com a publicação.
-- **Direito de arrependimento:** você pode desistir da compra de um pacote de crédito em até **7 dias**, sem dizer o motivo. Peça o reembolso na loja em que comprou ou escreva para contato@conkat.app. O crédito do pacote é retirado da sua conta. [CONFIRMAR COM O JURÍDICO: crédito já gasto dentro dos 7 dias]
+- O **primeiro anúncio** de cada CPF ou CNPJ fica 14 dias no ar sem custo, **uma única vez**, mesmo que a conta seja excluída e criada de novo.
+- Depois disso, a publicação e o destaque usam **crédito de uso**. Hoje esse crédito só existe quando a equipe o concede, como cortesia.
+- O valor de cada plano aparece no app antes de você confirmar. **Não há assinatura nem renovação automática.**
+- O prazo da publicação começa quando o anúncio é aprovado. Na renovação antecipada, começa quando o período atual termina.
+- Se o anúncio for recusado, a publicação já descontada continua valendo para você corrigir e reenviar. Se você excluir o anúncio antes de o período começar, o crédito volta para a sua conta.
+- O destaque só vale enquanto o anúncio estiver no ar e termina junto com a publicação.
+- Se a equipe retirar o anúncio por descumprir estes termos, o crédito já usado não volta.
+- O crédito de cortesia só serve dentro do Conkat: não é dinheiro e não pode ser sacado, transferido nem trocado. Ele não vence, mas **se perde quando a conta é excluída**.
 
-## 7. Disponibilidade e responsabilidade
+**Se um dia houver venda**, estes termos serão atualizados antes, com o preço, a forma de pagamento, o reembolso e o direito de desistir em 7 dias previsto no Código de Defesa do Consumidor.
 
-O serviço é oferecido "como está", sem garantia de funcionamento ininterrupto. Na medida permitida em lei, o Conkat **não responde** por: serviços contratados entre usuários, prejuízos dessa relação, conteúdo dos anúncios ou conduta de terceiros. Isso não afasta direitos do consumidor previstos em lei.
+O apoio por Pix oferecido no site é uma doação voluntária e não dá direito a crédito, destaque nem vantagem no app.
 
-## 8. Propriedade intelectual
+## 7. Responsabilidade
 
-O nome, a marca, o logotipo e o software do Conkat pertencem a [NOME COMPLETO]. O conteúdo dos anúncios pertence a quem o publicou.
+- Trabalhamos para manter o Conkat no ar e correto, mas podem acontecer falhas, interrupções e mudanças.
+- O prestador responde pelo serviço que oferece e pelo que anuncia. Antes de contratar, converse, peça referências e combine tudo por escrito.
+- O Conkat responde pelos próprios atos, na forma da lei. **Nada nestes termos retira direitos que a lei garante a você**, inclusive como consumidor.
+
+## 8. Marca e software
+
+O nome, a marca, o logotipo e o software do Conkat pertencem a Lucas Pedrozo Soares. Você pode usar o aplicativo e o site, mas não copiar, revender ou extrair os dados deles em massa.
 
 ## 9. Mudanças nestes termos
 
-Podemos alterar estes termos. Mudanças relevantes serão avisadas no app, e a versão aceita fica registrada no seu cadastro. Continuar usando o Conkat após o aviso significa concordar com a nova versão.
+Podemos mudar estes termos. A versão nova é publicada nesta página, com a data em que passa a valer. Se a mudança for importante, avisamos os prestadores por e-mail antes de ela valer. Quem não concordar pode excluir a conta.
 
-## 10. Lei aplicável e foro
+## 10. Lei e Justiça
 
-Valem as leis brasileiras. Se houver disputa, você pode levá-la à Justiça da cidade onde mora.
+Valem as leis brasileiras. Se houver um problema, escreva primeiro para contato@conkat.app: respondemos em até 15 dias. Você também pode procurar o Procon ou a Justiça da cidade onde mora.
