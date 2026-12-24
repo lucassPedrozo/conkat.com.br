@@ -8,9 +8,9 @@ noindex: true
 
 *Versão em revisão — vigência a partir de [DATA DE PUBLICAÇÃO]*
 
-Ao usar o Conkat você concorda com estes termos. Leia também a [Política de Privacidade]([LINK DA POLÍTICA]).
+Ao usar o Conkat você concorda com estes termos. Leia também a [Política de Privacidade](https://conkat.app/privacidade).
 
-**Quem somos:** [RAZÃO SOCIAL], CNPJ [CNPJ], Joinville/SC. **Contato:** contato@conkat.app.
+**Quem somos:** o Conkat é mantido por [NOME COMPLETO], pessoa física, desenvolvedor autônomo em Joinville/SC. Não há empresa (CNPJ) por trás do serviço. **Contato:** contato@conkat.app.
 
 ## 1. O que é o Conkat
 
@@ -46,6 +46,8 @@ A avaliação é uma nota de 1 a 5, anônima, uma por aparelho e por anúncio. *
 
 ## 6. Planos, preços e pagamento
 
+**A compra de crédito ainda não está disponível no app.** As regras de compra abaixo passam a valer quando ela for liberada.
+
 - O **primeiro anúncio** de cada pessoa ou empresa fica 14 dias no ar sem custo, **uma única vez por CPF ou CNPJ**, mesmo que a conta seja excluída e recriada.
 - Depois, a publicação e o impulsionamento (destaque) são vendidos **por período**, **sem assinatura e sem renovação automática**. O preço de cada plano é mostrado **em reais no app** e é **descontado do seu crédito de uso** quando você confirma a contratação.
 - O crédito é vendido em **pacotes de valor fixo**. Você compra o pacote pela **App Store ou pelo Google Play**, ao preço exibido na loja no momento da compra, e a loja segue as próprias regras de cobrança e reembolso. O Conkat não recebe dados de cartão.
@@ -55,7 +57,7 @@ A avaliação é uma nota de 1 a 5, anônima, uma por aparelho e por anúncio. *
 - O Conkat também pode **conceder crédito** (cortesia ou ajuste), com as mesmas regras do crédito comprado.
 - **Exclusão da conta e crédito:** se você excluir a conta, o crédito que sobrar **é perdido e não é devolvido nem pago em dinheiro**. Use ou confira o seu crédito antes de excluir.
 - O impulsionamento só vale enquanto o anúncio estiver no ar e termina junto com a publicação.
-- [CONFIRMAR COM O JURÍDICO] Direito de arrependimento (art. 49 do CDC) e política de reembolso para compras feitas fora das regras da loja.
+- **Direito de arrependimento:** você pode desistir da compra de um pacote de crédito em até **7 dias**, sem dizer o motivo. Peça o reembolso na loja em que comprou ou escreva para contato@conkat.app. O crédito do pacote é retirado da sua conta. [CONFIRMAR COM O JURÍDICO: crédito já gasto dentro dos 7 dias]
 
 ## 7. Disponibilidade e responsabilidade
 
@@ -63,7 +65,7 @@ O serviço é oferecido "como está", sem garantia de funcionamento ininterrupto
 
 ## 8. Propriedade intelectual
 
-O nome, a marca, o logotipo e o software do Conkat pertencem a [RAZÃO SOCIAL]. O conteúdo dos anúncios pertence a quem o publicou.
+O nome, a marca, o logotipo e o software do Conkat pertencem a [NOME COMPLETO]. O conteúdo dos anúncios pertence a quem o publicou.
 
 ## 9. Mudanças nestes termos
 
@@ -71,4 +73,4 @@ Podemos alterar estes termos. Mudanças relevantes serão avisadas no app, e a v
 
 ## 10. Lei aplicável e foro
 
-Lei brasileira. Foro da comarca de [COMARCA], salvo direito do consumidor de ajuizar no seu domicílio.
+Valem as leis brasileiras. Se houver disputa, você pode levá-la à Justiça da cidade onde mora.
