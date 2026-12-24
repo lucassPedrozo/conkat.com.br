@@ -2,100 +2,120 @@
 layout: ../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o Conkat trata, para quê e como exercer seus direitos."
-noindex: true
+noindex: false
 ---
 # Política de Privacidade do Conkat
 
-*Versão em revisão — vigência a partir de [DATA DE PUBLICAÇÃO]*
+*Em vigor desde 24 de dezembro de 2026*
 
-O Conkat é um aplicativo que ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Catarina e no Vale do Itapocu. Esta política explica quais dados tratamos, para quê, com quem compartilhamos e como você exerce seus direitos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
+O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Catarina e no Vale do Itapocu. Esta política explica quais dados usamos, para quê, com quem compartilhamos e como você exerce seus direitos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
-**Controlador** (quem responde pelos seus dados): [NOME COMPLETO], pessoa física, desenvolvedor autônomo em Joinville/SC.
-**Contato sobre privacidade:** contato@conkat.app. Por ser um agente de tratamento de pequeno porte, o Conkat não tem um encarregado (DPO) indicado, como permite a Resolução CD/ANPD nº 2/2022. Este e-mail é o canal para falar sobre seus dados.
+**Quem responde pelos seus dados (controlador):** Lucas Pedrozo Soares, pessoa física, desenvolvedor autônomo em Joinville/SC.
 
-## 1. Quem usa o Conkat
+**Contato sobre privacidade:** contato@conkat.app. Por ser um agente de tratamento de pequeno porte, o Conkat não indicou um encarregado (DPO), como permite a Resolução CD/ANPD nº 2/2022. Este e-mail é o canal para falar sobre os seus dados.
 
-- **Visitantes** procuram serviços, salvam favoritos, avaliam e chamam o prestador pelo WhatsApp. **Não precisam de conta.**
-- **Prestadores** criam conta, publicam anúncios e acompanham métricas.
+## 1. Resumo
 
-## 2. Dados que tratamos
+- Quem procura um serviço **não precisa de conta**. Favoritos, buscas e cidade ficam só no aparelho.
+- Quem anuncia cria uma conta. O anúncio é **público**; CPF ou CNPJ e o e-mail e o telefone da conta não são.
+- **Não vendemos dados** e não mostramos publicidade de terceiros.
 
-### Visitantes (sem conta)
+## 2. Dados de quem visita, sem conta
 
 | Dado | Para quê | Onde fica |
 |---|---|---|
-| Identificador de instalação (gerado pelo app) | Impedir avaliação repetida e contar exibições de anúncios | Só o **hash** (código irreversível) no servidor; o original fica no aparelho |
-| Nota (1 a 5) dada a um anúncio e, para nota **abaixo de 3**, o **motivo** (texto livre, de 5 a 500 caracteres, obrigatório) | Mostrar a nota média e permitir que a equipe analise avaliações abusivas | Servidor, ligados ao hash da instalação e não a você. O motivo só a equipe vê, nunca o público, e fica enquanto o anúncio existir. Não escreva dados pessoais nele |
-| Denúncia de anúncio (motivo e texto opcional) | Moderação | Servidor, ligada ao hash da instalação |
+| Código de instalação, criado pelo app | Impedir avaliação e denúncia repetidas e contar visitas aos anúncios | O original fica no aparelho. O servidor guarda só um código derivado dele (hash) |
+| Nota de 1 a 5 e, em nota abaixo de 3, o motivo escrito | Mostrar a nota média e analisar abusos | Servidor, sem o seu nome. Só a equipe vê o motivo |
+| Denúncia (motivo e texto opcional) | Analisar o anúncio denunciado | Servidor, sem o seu nome |
+| Uso dos anúncios: exibição, abertura e toque em um contato | Mostrar números ao prestador | Servidor, ligado ao código derivado |
 | Cidade escolhida, favoritos, buscas e anúncios vistos | Seu uso do app | **Só no seu aparelho** |
-| Localização aproximada | Sugerir sua cidade | Só se você permitir. O Conkat **não recebe** suas coordenadas. Para descobrir a cidade, o sistema do celular consulta o serviço de localização da Apple (iPhone) ou do Google (Android), que recebe a posição |
-| Eventos de uso (exibição do anúncio na lista, abertura do anúncio e toque em WhatsApp ou telefone) | Métricas para o prestador | Servidor, ligados ao hash da instalação, por 90 dias; depois só os totais por dia |
+| Localização | Sugerir a sua cidade | Só se você permitir. O Conkat **não recebe** a sua posição: quem a consulta é o serviço de localização do aparelho, da Apple ou do Google |
+| Endereço IP e dados técnicos da conexão | Segurança, limite de acessos e funcionamento | Servidores que hospedam o Conkat |
 
-### Prestadores (com conta)
+**Base legal:** legítimo interesse em operar o serviço e evitar abusos (art. 7º, IX). A localização depende da sua permissão, que você pode retirar nos ajustes do aparelho.
+
+## 3. Dados de quem anuncia, com conta
 
 | Dado | Para quê | Base legal (LGPD) |
 |---|---|---|
-| Nome, e-mail, telefone | Criar e operar a conta, avisos do serviço | Execução de contrato (art. 7º, V) |
-| CPF ou CNPJ | Verificar quem anuncia, evitar fraude e uso repetido de benefício | Legítimo interesse e prevenção a fraudes (art. 7º, IX e art. 11, II, g, quando aplicável) |
-| Foto de perfil e bio (opcionais) | Apresentar você na sua página pública de prestador | Execução de contrato |
-| Senha | Entrar na conta | Execução de contrato. Guardada apenas como hash |
-| Login com Google, Apple ou GitHub | Entrar sem senha | Execução de contrato. Recebemos o identificador e o e-mail confirmado do provedor |
-| Anúncios: título, descrição, bairro, preço, fotos, contatos (WhatsApp e, se você quiser, telefone, e-mail, Instagram e site) | Publicar o serviço, que é **público** | Execução de contrato |
-| Pedidos, crédito de uso (saldo) e extrato | Registro financeiro e contábil | Execução de contrato e obrigação legal (art. 7º, II) |
-| Aceite de termos e política (data e versão) | Comprovar o aceite | Legítimo interesse e exercício regular de direitos |
-| Endereço IP e navegador das sessões | Segurança da conta | Legítimo interesse |
+| Nome, e-mail e telefone | Criar e operar a conta e enviar avisos do serviço | Execução de contrato (art. 7º, V) |
+| CPF ou CNPJ | Verificar quem anuncia, manter uma conta por pessoa e evitar fraude | Execução de contrato e legítimo interesse (art. 7º, V e IX) |
+| Senha | Entrar na conta. Guardamos só um código derivado dela, nunca a senha | Execução de contrato |
+| Foto de perfil e bio, se você quiser | Apresentar você na sua página pública | Execução de contrato |
+| Anúncios: título, descrição, bairro, cidade, preço, fotos e contatos | Publicar o seu serviço | Execução de contrato |
+| Pedidos, crédito de uso e extrato | Registrar o uso do crédito | Execução de contrato |
+| Aceite dos termos e desta política (data e versão) | Comprovar o aceite | Exercício regular de direitos (art. 7º, VI) |
+| Endereço IP e navegador de cada acesso à conta | Segurança da conta | Legítimo interesse (art. 7º, IX) |
 
-**O que os anúncios mostram ao público:** título, descrição, bairro, cidade, preço, fotos, nome de exibição, foto de perfil, bio, contatos que você cadastrar, nota média e o selo de verificado. Quem recebe o link de um anúncio também o vê em conkat.app, sem os contatos. CPF/CNPJ, e-mail de login e telefone da conta **nunca** são exibidos.
+Nome, e-mail, telefone e CPF ou CNPJ são obrigatórios para anunciar. Sem eles, não dá para criar a conta.
 
-## 3. Pagamentos
+Se o app oferecer entrada com Google, Apple ou GitHub e você usar, recebemos desse serviço o seu identificador e o e-mail confirmado.
 
-A compra de publicação e de impulso é feita pela **App Store** ou pelo **Google Play**. O Conkat **não recebe** número de cartão nem dados bancários. Recebemos apenas a confirmação da compra (identificador da transação e do produto).
+**O que o público vê:** o anúncio, o nome de exibição, a foto de perfil, a bio, os contatos que você colocar no anúncio, a nota média e o selo de verificado. Quem abre o link de um anúncio em conkat.app também vê o anúncio, sem os contatos. **O CPF ou CNPJ e o e-mail e o telefone da conta não são mostrados**, a menos que você mesmo use esse e-mail ou telefone como contato do anúncio.
 
-## 4. Com quem compartilhamos (operadores)
+## 4. Pagamentos
 
-Usamos prestadores para operar o serviço. Eles tratam os dados só para isso:
+Hoje o Conkat não vende nada e não recebe dados de cartão nem de banco. Se isso mudar, esta política será atualizada antes. Se você fizer uma doação por Pix, o nome e o valor aparecem no extrato bancário do responsável pelo Conkat.
 
-| Operador | Função |
+## 5. Com quem compartilhamos
+
+Usamos estas empresas para o Conkat funcionar. Elas tratam os dados só para isso:
+
+| Empresa | Para quê |
 |---|---|
-| Render | Hospedagem da API |
-| TiDB Cloud (PingCAP) | Banco de dados |
-| Cloudflare | Armazenamento das fotos (R2), rede e proteção, e acesso restrito ao painel da equipe |
-| Resend | Envio de e-mails (códigos de confirmação, redefinição de senha e avisos sobre sua conta e seus anúncios) |
-| Google, Apple, GitHub | Login social, se você escolher |
-| Apple e Google (lojas) | Compras e distribuição do app |
-| Apple (iPhone) e Google (Android), serviço de localização | Descobrir a cidade a partir da posição do aparelho, se você usar "usar minha localização" |
+| Render | Hospedar o sistema |
+| TiDB Cloud (PingCAP) | Guardar o banco de dados |
+| Cloudflare | Hospedar o site e as fotos e proteger a rede |
+| Resend | Enviar os e-mails do serviço |
+| Apple e Google | Distribuir o app e, se você permitir, descobrir a sua cidade |
+| Google, Apple e GitHub | Entrada na conta, se for oferecida e você usar |
 
-Alguns operadores ficam fora do Brasil; a transferência segue o art. 33 da LGPD. Não vendemos dados.
+**Fora do Brasil:** o sistema e o banco de dados ficam nos **Estados Unidos**, e as outras empresas podem usar servidores em mais países. Sem elas, não dá para oferecer o Conkat.
 
-## 5. Por quanto tempo guardamos
+Também podemos entregar dados a autoridades quando a lei ou uma ordem judicial obrigar.
 
-- **Conta e anúncios:** até você excluir a conta.
-- **Eventos brutos de uso:** 90 dias; depois, só os totais por dia, sem identificador.
-- **Avaliações (com o motivo, se houver) e denúncias:** enquanto o anúncio existir. Elas são ligadas ao hash da instalação, e não à conta de quem anuncia, então a exclusão da conta não as apaga.
-- **Sessões:** até 30 dias sem uso; tokens vencidos são apagados todo dia.
-- **Códigos de confirmação:** 1 a 24 horas.
-- **Pedidos e extrato:** mantidos como registro contábil, **sem seus dados pessoais**, após a exclusão da conta.
+Ao tocar em um contato do anúncio, você sai do Conkat. O WhatsApp e os outros serviços seguem as próprias políticas.
 
-## 6. Seus direitos
+## 6. Por quanto tempo guardamos
 
-Você pode pedir: confirmação do tratamento, acesso, correção, anonimização ou eliminação, portabilidade, informação sobre compartilhamento e revogação de consentimento (art. 18).
+- **Conta e anúncios:** até você excluir a conta. Um anúncio excluído sai do ar na hora, e o conteúdo dele é apagado quando você exclui a conta ou nos pede.
+- **Registros de uso dos anúncios:** 90 dias. Depois ficam só os totais por dia.
+- **Avaliações e denúncias:** enquanto forem úteis para a nota e para a análise de abusos. Elas não ficam ligadas ao seu nome.
+- **Acessos à conta (IP e navegador):** até 30 dias depois do último uso.
+- **Códigos enviados por e-mail:** vencem em até 24 horas e são apagados todo dia.
+- **Pedidos e extrato do crédito:** continuam depois da exclusão da conta, sem o seu nome, e-mail, telefone ou documento.
+- **Cópias de segurança:** podem manter dados apagados por um período curto, até serem substituídas.
 
-- **Corrigir seus dados:** na tela *Conta > Meus dados*.
-- **Excluir a conta:** no app, em *Conta > Excluir minha conta*, ou pela página https://conkat.app/excluir-conta. A exclusão apaga o nome, e-mail, telefone, documento, foto de perfil e bio, apaga as fotos, os contatos e o texto dos seus anúncios, tira os anúncios do ar e encerra suas sessões. O crédito de uso que sobrar é perdido. Para evitar que o benefício de primeiro anúncio gratuito seja usado de novo, guardamos um **código irreversível (hash)** do documento, que não permite identificar você.
-- **Outros pedidos:** contato@conkat.app. Respondemos em até 15 dias.
+## 7. Seus direitos
 
-## 7. Segurança
+Você pode pedir, sem custo:
 
-Conexões protegidas por HTTPS; senhas guardadas com hash; sessões renováveis e revogáveis; acesso administrativo restrito e registrado em auditoria; fotos servidas por rede de entrega. Nenhum sistema é 100% seguro; em caso de incidente relevante, avisaremos você e a ANPD conforme a lei.
+- confirmação de que usamos seus dados e acesso a eles;
+- correção do que estiver errado ou desatualizado;
+- anonimização, bloqueio ou eliminação do que for desnecessário ou irregular;
+- portabilidade;
+- informação sobre com quem compartilhamos;
+- informação sobre a possibilidade de negar uma permissão e o que acontece nesse caso;
+- retirada de uma permissão que você deu;
+- eliminação dos dados usados com a sua permissão;
+- oposição a um uso que descumpra a lei.
 
-## 8. Crianças e adolescentes
+**Como pedir:**
 
-O Conkat não é destinado a menores de 18 anos e não coleta dados de crianças de propósito.
+- **Corrigir os dados:** no app, tocando no seu perfil em *Conta*.
+- **Excluir a conta:** no app, em *Conta > Excluir minha conta*, ou pela [página de exclusão](https://conkat.app/excluir-conta), que explica o que é apagado e o que fica.
+- **Outros pedidos:** contato@conkat.app. Respondemos em até **15 dias** e podemos pedir uma confirmação de que é você.
 
-## 9. Mudanças
+Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.
 
-Podemos atualizar esta política. Mudanças relevantes serão avisadas no app. A versão em vigor fica registrada no seu aceite.
+## 8. Segurança
 
-## 10. Contato e reclamações
+Usamos conexão protegida (HTTPS), senhas guardadas de forma que não dá para lê-las e acesso restrito e registrado ao painel da equipe. Nenhum sistema é totalmente seguro. Se houver um incidente que possa causar risco ou dano relevante a você, avisaremos você e a ANPD.
 
-contato@conkat.app · Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
+## 9. Crianças e adolescentes
+
+Só maiores de 18 anos podem criar conta. O Conkat não é voltado a crianças e não coleta os dados delas de propósito. Se você souber de um caso, escreva para contato@conkat.app.
+
+## 10. Mudanças
+
+Podemos atualizar esta política. A versão nova é publicada nesta página, com a data em que passa a valer. Se a mudança for importante, avisamos os prestadores por e-mail antes de ela valer.
