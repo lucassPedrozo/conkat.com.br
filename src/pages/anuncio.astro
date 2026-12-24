@@ -1,0 +1,57 @@
+---
+// Molde da página do anúncio compartilhado. Quem preenche é functions/anuncio/[id].js, em /anuncio/<id>.
+// Aberto sem id (/anuncio/) nenhum estado aparece, só a logo com o link para a página inicial.
+import Base from '../layouts/Base.astro';
+import Logo from '../components/Logo.astro';
+import StoreBadges from '../components/StoreBadges.astro';
+import { APP_LIVE, INSTAGRAM, LISTING_PAGE as T } from '../lib/content';
+---
+<Base title="Anúncio — Conkat" description={T.fallbackDescription} noindex>
+  <main id="conteudo" class="ad">
+    <a href="/" class="ad-logo" aria-label="Conkat, página inicial"><Logo /></a>
+
+    <article data-state="ok" hidden>
+      <img class="photo" data-field="photo" alt="" hidden />
+      <p class="category" data-field="category"></p>
+      <h1 data-field="title"></h1>
+      <p class="price" data-field="price"></p>
+      <p class="muted" data-field="place"></p>
+      <p class="by"><strong data-field="advertiser"></strong><span class="verified" data-field="verified">{T.verified}</span></p>
+      <p class="description" data-field="description"></p>
+      <div class="cta">
+        <a class="btn btn-primary" data-field="open" href="/">{T.open}</a>
+        {APP_LIVE ? <StoreBadges /> : <p class="muted">{T.soon} <a class="link" href={INSTAGRAM.url} rel="noopener">{INSTAGRAM.handle}</a>.</p>}
+      </div>
+    </article>
+
+    <section data-state="gone" hidden>
+      <h1>{T.gone.title}</h1>
+      <p class="muted">{T.gone.text}</p>
+      <a class="btn btn-primary" href="/">{T.home}</a>
+    </section>
+
+    <section data-state="error" hidden>
+      <h1>{T.error.title}</h1>
+      <p class="muted">{T.error.text}</p>
+      <a class="btn btn-primary" href="">{T.retry}</a>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .ad { max-width: 36rem; margin-inline: auto; padding: 2rem var(--gutter) 4rem; }
+  .ad-logo { display: inline-block; color: var(--ink); margin-bottom: 1.5rem; }
+  .ad-logo :global(.logo) { height: 2rem; width: auto; }
+  .photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-media); background: var(--primary-soft); margin-bottom: 1.5rem; }
+  .category { color: var(--primary); font-weight: 600; font-size: 0.95rem; }
+  h1 { font-size: var(--step-h1); letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); margin-block: 0.25rem 0.75rem; overflow-wrap: anywhere; }
+  .price { color: var(--primary); font-weight: 600; font-size: 1.2rem; }
+  .muted { color: var(--text-muted); }
+  .by { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.25rem; }
+  .verified { background: var(--primary-soft); color: var(--primary-strong); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.85rem; font-weight: 600; }
+  .description { margin-top: 1.25rem; white-space: pre-line; overflow-wrap: anywhere; }
+  .cta { display: grid; gap: 1rem; margin-top: 2rem; }
+  .link { color: var(--primary); font-weight: 600; }
+  section { display: grid; justify-items: start; gap: 1rem; padding-top: 3rem; }
+  [hidden] { display: none; }
+</style>
