@@ -6,7 +6,7 @@ noindex: false
 ---
 # Termos de Uso do Conkat
 
-*Em vigor desde 24 de dezembro de 2026*
+*Em vigor desde 25 de dezembro de 2026*
 
 Estes termos são o acordo entre você e o Conkat. Ao usar o aplicativo ou o site, você concorda com eles. Leia também a [Política de Privacidade](https://conkat.app/privacidade).
 
@@ -18,7 +18,7 @@ O Conkat é um espaço de **anúncios** de serviços locais. Ele **aproxima** qu
 
 ## 2. Quem pode usar
 
-- **Visitante:** qualquer pessoa pode buscar, salvar favoritos, avaliar e denunciar anúncios, sem conta.
+- **Visitante:** qualquer pessoa pode buscar, salvar favoritos, chamar o prestador e denunciar anúncios, sem conta. Avaliar também não exige conta, mas só vale para quem chamou o prestador (item 5).
 - **Prestador:** pessoa com 18 anos ou mais, ou empresa, com CPF ou CNPJ válido, que cria conta para anunciar. Cada CPF ou CNPJ pode ter **uma** conta.
 
 ## 3. Conta do prestador
@@ -46,7 +46,8 @@ Você responde pelo que publica (texto, fotos, preços e contatos). É proibido 
 ## 5. Avaliações e denúncias
 
 - A avaliação é uma nota de 1 a 5, sem identificar quem avaliou. Vale uma por aparelho em cada anúncio, e uma nova substitui a anterior.
-- **Para dar nota abaixo de 3, é preciso escrever um motivo.** Só a equipe vê o motivo. Não escreva dados pessoais nele.
+- **Só avalia quem chamou o prestador pelo Conkat**, ou seja, tocou em um contato do anúncio no mesmo aparelho nos últimos 90 dias. Isso não quer dizer que o serviço foi contratado.
+- Junto da nota, você pode escrever como foi, se quiser. Só a equipe vê o texto. Não escreva dados pessoais nele.
 - A equipe pode invalidar avaliação falsa, ofensiva ou feita em massa. Ela deixa de contar na nota média.
 - Qualquer pessoa pode **denunciar** um anúncio no app. Se um conteúdo violar um direito seu, escreva também para contato@conkat.app com o link do anúncio e a explicação. A equipe analisa e retira o que violar a lei ou estes termos.
 
