@@ -1,28 +1,32 @@
 ---
 // Folha "Onde você procura?" (seleção de cidade), aberta sobre a Início, como no app.
 import Icon from '../Icon.astro';
-const cities = [['Joinville', true], ['Jaraguá do Sul', false], ['Araquari', false], ['São Francisco do Sul', false], ['Guaramirim', false]] as const;
+const cities = [['Joinville', true], ['Araquari', false], ['Guaramirim', false], ['Jaraguá do Sul', false], ['São Francisco do Sul', false]] as const;
 ---
 <div class="city-screen">
   <div class="scrim" aria-hidden="true"></div>
   <div class="sheet">
     <span class="grab" aria-hidden="true"></span>
-    <p class="sheet-title">Onde você procura?</p>
-    <span class="sheet-field"><Icon name="magnifying-glass" size={14} />Buscar cidade</span>
-    <ul class="city-list">
-      {cities.map(([c, on], i) => (
-        <li class={on ? 'on stagger' : 'stagger'} style={`--i:${i}`}>
-          <Icon name="map-pin" size={15} /><span>{c}, SC</span>{on && <Icon name="check" size={15} />}
-        </li>
-      ))}
-    </ul>
+    <p class="sheet-title">Onde você procura?<span class="close"><Icon name="x" /></span></p>
+    <span class="sheet-field"><Icon name="magnifying-glass" />Buscar cidade</span>
+    <span class="locate"><span class="locate-icon"><Icon name="crosshair" /></span>Usar minha localização</span>
+    <div>
+      <p class="group">Cidades com anúncios</p>
+      <ul class="city-list">
+        {cities.map(([c, on], i) => (
+          <li class={on ? 'on stagger' : 'stagger'} style={`--i:${i}`}>
+            <Icon name="map-pin" /><span>{c}, SC</span>{on && <Icon name="check" />}
+          </li>
+        ))}
+      </ul>
+    </div>
   </div>
 </div>
 
 <style>
   .city-screen {
     position: absolute;
-    inset: -2.6em 0 0;
+    inset: calc(-1 * var(--status)) 0 0;
   }
   .scrim {
     position: absolute;
@@ -33,35 +37,82 @@ const cities = [['Joinville', true], ['Jaraguá do Sul', false], ['Araquari', fa
     position: absolute;
     left: 0;
     right: 0;
+    top: calc(140 * var(--u));
     bottom: 0;
     display: grid;
-    gap: 0.75em;
-    padding: 0.6em 1.1em 1.4em;
-    border-radius: 1.4em 1.4em 0 0;
+    align-content: start;
+    gap: calc(16 * var(--u));
+    padding: calc(10 * var(--u)) calc(20 * var(--u)) 0;
+    border-radius: calc(24 * var(--u)) calc(24 * var(--u)) 0 0;
     background: var(--surface);
   }
   .grab {
     justify-self: center;
-    width: 2.4em;
-    height: 0.25em;
-    border-radius: 1em;
+    width: calc(40 * var(--u));
+    height: calc(5 * var(--u));
+    margin-bottom: calc(-8 * var(--u));
+    border-radius: 999px;
     background: var(--border-strong);
   }
   .sheet-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     font-family: var(--font-display);
     font-weight: 600;
-    font-size: 1.05em;
+    font-size: calc(22 * var(--u));
+    line-height: calc(27 * var(--u));
     letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .close,
+  .locate-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: calc(36 * var(--u));
+    height: calc(36 * var(--u));
+    border-radius: 50%;
+    background: #f1f3f5;
+  }
+  .close :global(.icon),
+  .locate-icon :global(.icon) {
+    width: calc(18 * var(--u));
+    height: calc(18 * var(--u));
   }
   .sheet-field {
     display: flex;
     align-items: center;
-    gap: 0.5em;
-    padding: 0.6em 0.8em;
+    gap: calc(10 * var(--u));
+    min-height: calc(48 * var(--u));
+    padding: 0 calc(16 * var(--u));
     border-radius: 999px;
     background: var(--background);
     color: var(--text-muted);
-    font-size: 0.68em;
+    font-size: calc(15 * var(--u));
+  }
+  .sheet-field :global(.icon) {
+    width: calc(20 * var(--u));
+    height: calc(20 * var(--u));
+  }
+  .locate {
+    display: flex;
+    align-items: center;
+    gap: calc(16 * var(--u));
+    min-height: calc(44 * var(--u));
+    font-size: calc(15 * var(--u));
+    font-weight: 600;
+    color: var(--primary);
+  }
+  .locate-icon {
+    background: var(--primary-soft);
+  }
+  .group {
+    padding-bottom: calc(12 * var(--u));
+    font-size: calc(13 * var(--u));
+    line-height: calc(18 * var(--u));
+    font-weight: 500;
+    color: var(--text-muted);
   }
   .city-list {
     margin: 0;
@@ -71,19 +122,22 @@ const cities = [['Joinville', true], ['Jaraguá do Sul', false], ['Araquari', fa
   .city-list li {
     display: flex;
     align-items: center;
-    gap: 0.6em;
-    padding: 0.7em 0.1em;
+    gap: calc(12 * var(--u));
+    min-height: calc(54 * var(--u));
     border-top: 1px solid var(--border);
-    font-size: 0.75em;
+    font-size: calc(15 * var(--u));
   }
   .city-list li span {
     flex: 1;
   }
   .city-list li :global(.icon) {
+    width: calc(20 * var(--u));
+    height: calc(20 * var(--u));
     color: var(--text-muted);
   }
   .city-list li.on {
     font-weight: 600;
+    color: var(--ink);
   }
   .city-list li.on :global(.icon) {
     color: var(--primary);

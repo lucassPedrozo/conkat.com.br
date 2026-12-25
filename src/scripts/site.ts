@@ -92,26 +92,32 @@ function header() {
 }
 
 // ---------------------------------------------------------------------------
-// Palavra que gira ("Qual [serviço] você procura?"): mesmo intervalo e movimento do app
+// Palavra do título da Início ("Qual [conserto] você procura?"): como no app, troca até a
+// última da lista e para. Com movimento reduzido, já mostra a última.
 // ---------------------------------------------------------------------------
 function rotators() {
-  if (reduceMotion) return;
   document.querySelectorAll<HTMLElement>('.rotator').forEach((el) => {
     const words: string[] = JSON.parse(el.dataset.words || '[]');
     const word = el.querySelector<HTMLElement>('.rotator-word');
     if (!word || words.length < 2) return;
-    let i = 0;
-    let visible = false;
-    new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; }).observe(el);
-    const ease = 'cubic-bezier(0.2, 0, 0, 1)';
-    window.setInterval(async () => {
-      if (!visible || document.hidden) return;
-      // Sai para cima (150 ms) e a próxima entra de baixo (200 ms), como no app
-      await word.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-0.5em)' }], { duration: 150, easing: ease, fill: 'forwards' }).finished;
-      i = (i + 1) % words.length;
-      word.textContent = words[i];
-      word.animate([{ opacity: 0, transform: 'translateY(0.5em)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: ease, fill: 'forwards' });
-    }, 2800);
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      word.textContent = words[words.length - 1];
+      return;
+    }
+    const easing = 'cubic-bezier(0.2, 0, 0, 1)';
+    const change = (next: number) => {
+      if (next >= words.length) return;
+      window.setTimeout(async () => {
+        // A palavra sai para cima, o espaço dela vai à largura da próxima, e a próxima entra de baixo
+        await word.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-0.3em)' }], { duration: 200, easing, fill: 'forwards' }).finished;
+        const from = el.offsetWidth;
+        word.textContent = words[next];
+        await el.animate([{ width: `${from}px` }, { width: `${el.offsetWidth}px` }], { duration: 250, easing }).finished;
+        word.animate([{ opacity: 0, transform: 'translateY(0.3em)' }, { opacity: 1, transform: 'none' }], { duration: 250, easing, fill: 'forwards' });
+        change(next + 1);
+      }, 2800);
+    };
+    once(el, () => change(1));
   });
 }
 

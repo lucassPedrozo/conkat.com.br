@@ -1,42 +1,43 @@
 ---
-// Tab bar flutuante do app (abas do visitante).
+// Tab bar flutuante do app (abas do visitante). A aba ativa usa o ícone cheio.
 import Icon from '../Icon.astro';
-import type { IconName } from '../../lib/icons';
-interface Props { active: string }
-const { active } = Astro.props;
-const tabs: [string, IconName][] = [['Início', 'house'], ['Anúncios', 'squares-four'], ['Favoritos', 'heart'], ['Conta', 'user']];
 ---
 <div class="tabbar" aria-hidden="true">
-  {tabs.map(([label, icon]) => (
-    <span class={label === active ? 'tab active' : 'tab'}><Icon name={icon} size={18} />{label}</span>
-  ))}
+  <span class="tab active"><Icon name="house-fill" />Início</span>
+  <span class="tab"><Icon name="squares-four" />Anúncios</span>
+  <span class="tab"><Icon name="heart" />Favoritos</span>
+  <span class="tab"><Icon name="user" />Conta</span>
 </div>
 
 <style>
   .tabbar {
     position: absolute;
-    left: 0.8em;
-    right: 0.8em;
-    bottom: 0.9em;
+    left: calc(16 * var(--u));
+    right: calc(16 * var(--u));
+    bottom: calc(24 * var(--u));
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    padding: 0.5em 1em;
-    border-radius: 1.5em;
+    min-height: calc(64 * var(--u));
+    padding: calc(9 * var(--u)) calc(19 * var(--u));
+    border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--border);
-    box-shadow: 0 6px 16px -8px rgba(11, 43, 42, 0.18);
+    box-shadow: 0 calc(6 * var(--u)) calc(16 * var(--u)) calc(-8 * var(--u)) rgba(11, 43, 42, 0.18);
   }
   .tab {
     display: grid;
     justify-items: center;
-    gap: 0.15em;
-    font-size: 0.56em;
+    gap: calc(2 * var(--u));
+    min-width: calc(44 * var(--u));
+    font-size: calc(12 * var(--u));
+    line-height: calc(16 * var(--u));
     font-weight: 500;
     color: var(--text-muted);
   }
   .tab :global(.icon) {
-    width: 2em;
-    height: 2em;
+    width: calc(24 * var(--u));
+    height: calc(24 * var(--u));
   }
   .tab.active {
     color: var(--primary);

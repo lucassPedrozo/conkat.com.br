@@ -1,5 +1,6 @@
 ---
 // Moldura de celular com a tela do app. O conteúdo da tela vem pelo slot.
+// --u é 1 ponto da tela do app (390 de largura): as telas usam as medidas de src/theme/tokens.ts do app.
 interface Props { class?: string; label: string }
 const { class: className = '', label } = Astro.props;
 ---
@@ -33,6 +34,8 @@ const { class: className = '', label } = Astro.props;
       0 18px 36px -18px rgba(11, 43, 42, 0.35);
     /* O texto da tela acompanha o tamanho do aparelho (16px numa tela de 300px) */
     font-size: calc(var(--pw) * 0.05334);
+    --u: calc(var(--pw) * 0.932 / 390);
+    --status: calc(46 * var(--u));
   }
   .phone-screen {
     position: relative;
@@ -48,12 +51,13 @@ const { class: className = '', label } = Astro.props;
     inset: 0;
     z-index: -1;
     background: url('/pattern.svg') 0 0 / 420px auto repeat;
-    opacity: 0.35;
+    opacity: 0.1;
   }
   .phone-status {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: var(--status);
     padding: 0.85em 1.4em 0.4em;
     font-size: 0.72em;
     font-weight: 600;
@@ -66,7 +70,7 @@ const { class: className = '', label } = Astro.props;
   }
   .phone-content {
     position: relative;
-    height: calc(100% - 2.6em);
-    padding: 0.55em 0.8em 0;
+    height: calc(100% - var(--status));
+    padding: calc(4 * var(--u)) calc(16 * var(--u)) 0;
   }
 </style>

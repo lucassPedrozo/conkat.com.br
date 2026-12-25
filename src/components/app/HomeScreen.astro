@@ -1,93 +1,114 @@
 ---
-// Tela Início do app: marca, cidade, bloco "Qual [serviço] você procura?" com a palavra que gira
-// (as mesmas palavras e o mesmo intervalo do app), anúncios recentes e tab bar flutuante.
+// Tela Início do app: marca, cidade, bloco "Qual [conserto] você procura?" (a palavra troca uma
+// vez e para, como no app), categorias em grade, anúncios da cidade e tab bar flutuante.
+// Categorias e nomes curtos: os da API em produção, na ordem do app (CategoryGrid).
 import Logo from '../Logo.astro';
 import Icon from '../Icon.astro';
 import ListingCard from './ListingCard.astro';
 import TabBar from './TabBar.astro';
+import type { IconName } from '../../lib/icons';
 import encanador from '../../assets/photos/encanador.jpg';
 import cozinha from '../../assets/photos/cozinha.jpg';
-import pintura from '../../assets/photos/pintura.jpg';
 const { eager = false } = Astro.props as { eager?: boolean };
-const words = ['serviço', 'conserto', 'reparo', 'atendimento', 'reforma'];
+const words = ['conserto', 'serviço'];
+const categories: [string, IconName][] = [
+  ['Manutenção Residencial', 'house'],
+  ['Construção', 'hammer'],
+  ['Limpeza', 'broom'],
+  ['Assistência Técnica', 'wrench'],
+  ['Informática', 'laptop'],
+  ['Automotivo', 'car'],
+  ['Beleza', 'scissors'],
+  ['Todas (14)', 'squares-four'],
+];
 ---
 <div class="home">
   <div class="home-top">
     <Logo class="home-logo" />
-    <span class="city"><Icon name="map-pin" size={12} />Joinville<Icon name="caret-down" size={10} /></span>
+    <span class="city"><Icon name="map-pin" />Joinville<Icon name="caret-down" /></span>
   </div>
   <div class="search-block">
     <p class="hero-q">
-      Qual <span class="rotator" data-words={JSON.stringify(words)} aria-hidden="true"><span class="rotator-word">{words[0]}</span></span><span class="visually-hidden">serviço</span>
-      você procura?
+      Qual <span class="rotator" data-words={JSON.stringify(words)} aria-hidden="true"><span class="rotator-word">{words[0]}</span></span><span class="visually-hidden">serviço</span> você<br />procura?
     </p>
-    <span class="field"><Icon name="magnifying-glass" size={15} />Eletricista, diarista, montador…</span>
+    <span class="field"><Icon name="magnifying-glass" />Eletricista, diarista, montador…</span>
+    <span class="verified"><Icon name="seal-check-fill" />Todo prestador tem CPF ou CNPJ conferido</span>
   </div>
-  <div class="home-head"><span>Publicados recentemente</span><span class="see">Ver todos</span></div>
-  <div class="home-list">
-    <ListingCard class="stagger" style="--i:0" title="Encanador residencial" category="Manutenção Residencial" price="A partir de R$ 120" rating="4,8" photo={encanador} eager={eager} />
-    <ListingCard class="stagger" style="--i:1" title="Diarista — limpeza completa" category="Limpeza e Conservação" price="R$ 180 por dia" rating="4,9" photo={cozinha} eager={eager} />
-    <ListingCard class="stagger" style="--i:2" title="Pintura de apartamentos" category="Construção e Reformas" price="R$ 35 por m²" rating="4,7" photo={pintura} eager={eager} />
+  <div class="home-section">
+    <p class="home-title">Categorias</p>
+    <div class="cats">
+      {categories.map(([name, icon]) => (
+        <span class="cat"><span class="cat-icon"><Icon name={icon} /></span>{name}</span>
+      ))}
+    </div>
   </div>
-  <TabBar active="Início" />
+  <div class="home-section">
+    <p class="home-title">Anúncios em Joinville<span class="see">Ver todos</span></p>
+    <ListingCard class="stagger" style="--i:0" title="Encanador residencial" category="Manutenção Residencial" area="América" price="a partir de R$ 120" rating="4,8 (23)" photo={encanador} eager={eager} />
+    <ListingCard class="stagger" style="--i:1" title="Diarista — limpeza completa" category="Limpeza e Conservação" area="Iririú" price="R$ 180 por dia" rating="4,9 (31)" photo={cozinha} eager={eager} />
+  </div>
+  <TabBar />
 </div>
 
 <style>
   .home {
-    display: grid;
-    gap: 0.8em;
-    align-content: start;
     height: 100%;
   }
   .home-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 0.25em;
+    min-height: calc(54 * var(--u));
   }
   .home :global(.home-logo) {
-    height: 1.05em;
+    height: calc(24 * var(--u));
     width: auto;
     color: var(--ink);
   }
   .city {
     display: inline-flex;
     align-items: center;
-    gap: 0.3em;
-    padding: 0.3em 0.65em 0.3em 0.5em;
+    gap: calc(6 * var(--u));
+    min-height: calc(34 * var(--u));
+    padding: 0 calc(12 * var(--u));
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--border);
-    font-size: 0.64em;
+    font-size: calc(13 * var(--u));
     font-weight: 600;
+    color: var(--ink);
+  }
+  .city :global(.icon) {
+    width: calc(14 * var(--u));
+    height: calc(14 * var(--u));
   }
   .city :global(.icon:first-child) {
+    width: calc(16 * var(--u));
+    height: calc(16 * var(--u));
     color: var(--primary);
-  }
-  .city :global(.icon:last-child) {
-    color: var(--text-muted);
   }
   .search-block {
     display: grid;
-    gap: 0.8em;
-    padding: 1em 0.9em 0.9em;
-    border-radius: 1.35em;
+    gap: calc(16 * var(--u));
+    margin-top: calc(16 * var(--u));
+    padding: calc(20 * var(--u)) calc(18 * var(--u)) calc(18 * var(--u));
+    border-radius: calc(28 * var(--u));
     background: var(--surface);
     border: 1px solid var(--border);
   }
   .hero-q {
     font-family: var(--font-display);
     font-weight: 600;
-    font-size: 1.24em;
-    line-height: 1.2;
+    font-size: calc(26 * var(--u));
+    line-height: calc(31 * var(--u));
     letter-spacing: -0.02em;
+    color: var(--ink);
+    white-space: nowrap;
   }
   .rotator {
     display: inline-block;
-    color: var(--accent-text);
-    overflow: hidden;
     vertical-align: bottom;
-    height: 1.2em;
+    color: var(--accent-text);
   }
   .rotator-word {
     display: inline-block;
@@ -95,29 +116,87 @@ const words = ['serviço', 'conserto', 'reparo', 'atendimento', 'reforma'];
   .field {
     display: flex;
     align-items: center;
-    gap: 0.5em;
-    padding: 0.65em 0.8em;
+    gap: calc(10 * var(--u));
+    min-height: calc(48 * var(--u));
+    padding: 0 calc(16 * var(--u));
     border-radius: 999px;
     background: var(--background);
     color: var(--text-muted);
-    font-size: 0.7em;
+    font-size: calc(15 * var(--u));
     white-space: nowrap;
-    overflow: hidden;
   }
-  .home-head {
+  .field :global(.icon) {
+    width: calc(20 * var(--u));
+    height: calc(20 * var(--u));
+  }
+  .verified {
     display: flex;
+    align-items: center;
+    gap: calc(8 * var(--u));
+    font-size: calc(13 * var(--u));
+    line-height: calc(18 * var(--u));
+    color: var(--text-muted);
+  }
+  .verified :global(.icon) {
+    flex: none;
+    width: calc(16 * var(--u));
+    height: calc(16 * var(--u));
+    color: var(--primary);
+  }
+  .home-section {
+    display: grid;
+    gap: calc(12 * var(--u));
+    margin-top: calc(24 * var(--u));
+  }
+  .home-title {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: baseline;
-    padding: 0 0.25em;
-    font-size: 0.76em;
+    font-size: calc(17 * var(--u));
+    line-height: calc(22 * var(--u));
     font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
   }
   .see {
+    padding-right: calc(4 * var(--u));
+    font-size: calc(15 * var(--u));
+    letter-spacing: 0;
     color: var(--primary);
-    font-size: 0.85em;
   }
-  .home-list {
+  .cats {
     display: grid;
-    gap: 0.6em;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: calc(8 * var(--u));
+  }
+  .cat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(6 * var(--u));
+    min-height: calc(84 * var(--u));
+    padding: calc(12 * var(--u)) calc(2 * var(--u));
+    border-radius: calc(16 * var(--u));
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: calc(12 * var(--u));
+    line-height: calc(16 * var(--u));
+    font-weight: 500;
+    text-align: center;
+    color: var(--ink);
+  }
+  .cat-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: calc(30 * var(--u));
+    height: calc(30 * var(--u));
+    border-radius: calc(10 * var(--u));
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
+  .cat-icon :global(.icon) {
+    width: calc(20 * var(--u));
+    height: calc(20 * var(--u));
   }
 </style>

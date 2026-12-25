@@ -20,27 +20,33 @@ import encanador from '../assets/photos/encanador.jpg';
     <div class="f-stage" aria-hidden="true">
       <Phone class="f-phone" label="">
         <div class="ad">
+          <div class="ad-top"><Icon name="arrow-left" /><span><Icon name="dots-three" /><Icon name="share-network" /><Icon name="heart" /></span></div>
           <Image src={encanador} alt="" widths={[300, 540]} sizes="270px" class="ad-photo" />
-          <div class="ad-chips"><span class="ad-chip">Manutenção Residencial</span></div>
+          <span class="ad-chip">Manutenção Residencial</span>
           <p class="ad-title">Encanador — reparos e instalações</p>
           <p class="ad-part" data-part="1">
-            <span class="ad-price">A partir de R$ 120</span>
+            <span class="ad-price">a partir de R$ 120</span>
             <span class="pin">1</span>
           </p>
           <p class="ad-part" data-part="2">
-            <span class="ad-rating"><Icon name="star-fill" size={12} /><strong>4,8</strong><span>· 23 avaliações</span></span>
+            <span class="ad-rating"><Icon name="star-fill" />4,8 · 23 avaliações</span>
             <span class="pin">2</span>
           </p>
           <div class="ad-part ad-pro" data-part="3">
             <span class="ad-avatar">RC</span>
             <span class="ad-pro-info">
               <span class="ad-pro-name">Rafael Costa</span>
-              <span class="ad-ver"><Icon name="seal-check" size={11} />Verificado</span>
+              <span class="ad-ver"><Icon name="seal-check-fill" />Verificado</span>
+              <span class="ad-all">Ver todos os anúncios</span>
             </span>
             <span class="pin">3</span>
           </div>
+          <p class="ad-head">Sobre o serviço</p>
           <p class="ad-desc">Vazamentos, troca de registro, desentupimento e instalação de louças. Atendo Joinville e Araquari.</p>
-          <span class="ad-wa"><Icon name="whatsapp-logo" size={18} />Chamar no WhatsApp</span>
+          <div class="ad-foot">
+            <span class="ad-wa"><Icon name="whatsapp-logo" />Chamar no WhatsApp</span>
+            <span class="ad-call"><Icon name="phone" />Ligar</span>
+          </div>
         </div>
       </Phone>
     </div>
@@ -195,34 +201,47 @@ import encanador from '../assets/photos/encanador.jpg';
   .ad {
     display: flex;
     flex-direction: column;
-    gap: 0.55em;
+    gap: calc(8 * var(--u));
     height: 100%;
-    padding-bottom: 0.9em;
+  }
+  .ad-top,
+  .ad-top span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(16 * var(--u));
+    color: var(--ink);
+  }
+  .ad-top {
+    min-height: calc(50 * var(--u));
+  }
+  .ad-top :global(.icon) {
+    width: calc(22 * var(--u));
+    height: calc(22 * var(--u));
   }
   .ad :global(.ad-photo) {
     width: 100%;
-    height: 10.4em;
+    height: calc(200 * var(--u));
     flex: none;
     object-fit: cover;
-    border-radius: 1.1em;
-  }
-  .ad-chips {
-    display: flex;
-    margin-top: 0.15em;
+    border-radius: calc(24 * var(--u));
   }
   .ad-chip {
-    padding: 0.25em 0.6em;
+    align-self: flex-start;
+    margin-top: calc(6 * var(--u));
+    padding: calc(3 * var(--u)) calc(9 * var(--u));
     border-radius: 999px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    font-size: 0.62em;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: calc(12 * var(--u));
+    line-height: calc(16 * var(--u));
     font-weight: 600;
   }
   .ad-title {
     font-family: var(--font-display);
     font-weight: 600;
-    font-size: 1.18em;
-    line-height: 1.2;
+    font-size: calc(26 * var(--u));
+    line-height: calc(31 * var(--u));
     letter-spacing: -0.02em;
     color: var(--ink);
   }
@@ -230,10 +249,10 @@ import encanador from '../assets/photos/encanador.jpg';
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.6em;
-    margin-inline: -0.45em;
-    padding: 0.4em 0.45em;
-    border-radius: 0.75em;
+    gap: calc(12 * var(--u));
+    margin-inline: calc(-8 * var(--u));
+    padding: calc(7 * var(--u)) calc(8 * var(--u));
+    border-radius: calc(14 * var(--u));
     box-shadow: 0 0 0 1.5px transparent;
     transition:
       box-shadow var(--t-base) var(--ease-out),
@@ -246,25 +265,25 @@ import encanador from '../assets/photos/encanador.jpg';
   .ad-price {
     color: var(--primary);
     font-weight: 600;
-    font-size: 0.85em;
+    font-size: calc(16 * var(--u));
   }
   .ad-rating {
     display: inline-flex;
     align-items: center;
-    gap: 0.3em;
-    font-size: 0.75em;
+    gap: calc(4 * var(--u));
+    font-size: calc(14 * var(--u));
+    font-weight: 500;
   }
   .ad-rating :global(.icon) {
+    width: calc(15 * var(--u));
+    height: calc(15 * var(--u));
     color: var(--accent);
-  }
-  .ad-rating span {
-    color: var(--text-muted);
   }
   .ad-pro {
     justify-content: flex-start;
     margin-inline: 0;
-    padding: 0.6em 0.75em;
-    border-radius: 1em;
+    padding: calc(12 * var(--u));
+    border-radius: calc(20 * var(--u));
     background: var(--surface);
     box-shadow: 0 0 0 1px var(--border);
   }
@@ -275,48 +294,87 @@ import encanador from '../assets/photos/encanador.jpg';
     display: grid;
     place-items: center;
     flex: none;
-    width: 2.15em;
-    height: 2.15em;
+    width: calc(46 * var(--u));
+    height: calc(46 * var(--u));
     border-radius: 50%;
     background: var(--primary-soft);
     color: var(--primary);
     font-weight: 600;
-    font-size: 0.75em;
+    font-size: calc(15 * var(--u));
   }
   .ad-pro-info {
     display: grid;
+    gap: calc(2 * var(--u));
+    font-size: calc(13 * var(--u));
+    line-height: calc(18 * var(--u));
   }
   .ad-pro-name {
-    font-size: 0.75em;
+    font-size: calc(16 * var(--u));
+    line-height: calc(21 * var(--u));
     font-weight: 600;
-    line-height: 1.3;
+    color: var(--ink);
   }
   .ad-ver {
     display: inline-flex;
     align-items: center;
-    gap: 0.25em;
+    gap: calc(4 * var(--u));
     color: var(--primary);
-    font-size: 0.62em;
     font-weight: 500;
   }
-  .ad-desc {
-    margin-top: 0.2em;
-    font-size: 0.68em;
-    line-height: 1.5;
+  .ad-ver :global(.icon) {
+    width: calc(16 * var(--u));
+    height: calc(16 * var(--u));
+  }
+  .ad-all {
     color: var(--text-muted);
   }
-  .ad-wa {
-    margin-top: auto;
+  .ad-head {
+    margin-top: calc(6 * var(--u));
+    font-size: calc(17 * var(--u));
+    line-height: calc(22 * var(--u));
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .ad-desc {
+    font-size: calc(15 * var(--u));
+    line-height: calc(22 * var(--u));
+    color: var(--text);
+  }
+  .ad-foot {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    gap: calc(8 * var(--u));
+    padding: calc(12 * var(--u)) calc(16 * var(--u)) calc(28 * var(--u));
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+  }
+  .ad-wa,
+  .ad-call {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.5em;
-    padding: 0.8em;
+    gap: calc(8 * var(--u));
+    min-height: calc(52 * var(--u));
+    padding: 0 calc(20 * var(--u));
     border-radius: 999px;
+    font-size: calc(15 * var(--u));
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .ad-wa {
+    flex: 1;
     background: var(--primary);
     color: var(--text-on-dark);
-    font-size: 0.8em;
-    font-weight: 600;
+  }
+  .ad-call {
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+  }
+  .ad-foot :global(.icon) {
+    width: calc(20 * var(--u));
+    height: calc(20 * var(--u));
   }
   .pin {
     display: inline-grid;
