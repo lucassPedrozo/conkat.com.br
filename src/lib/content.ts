@@ -93,7 +93,7 @@ export const FAQ = [
   ['Preciso de conta para contratar?', 'Não. Buscar, salvar e avaliar anúncios não exige cadastro. Só profissionais que anunciam têm conta.'],
   ['O pagamento do serviço passa pelo Conkat?', 'Não. O Conkat não intermedeia pagamentos. Preço e forma de pagamento são combinados direto com o profissional.'],
   ['O Conkat garante o serviço?', 'Não. O Conkat confere o CPF ou CNPJ de quem anuncia e revisa cada anúncio antes de publicar, mas o serviço é contratado direto com o profissional. Use as avaliações para escolher e combine tudo pelo WhatsApp.'],
-  ['Quem pode avaliar um anúncio?', 'Qualquer pessoa com o app, uma vez por aparelho. A avaliação é só a nota, de 1 a 5 estrelas.'],
+  ['Quem pode avaliar um anúncio?', 'Quem chamou o prestador pelo app nos últimos 90 dias, uma vez por aparelho. A avaliação é uma nota de 1 a 5 estrelas. O texto é opcional, e só a equipe do Conkat lê.'],
   ['Quanto custa anunciar?', 'O primeiro anúncio fica 14 dias no ar sem custo, contados a partir da aprovação. Depois, a publicação é paga com o saldo da conta, e os planos aparecem no app. Por enquanto, o saldo é recarregado pela equipe do Conkat.'],
 ] as const;
 

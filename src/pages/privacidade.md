@@ -6,7 +6,7 @@ noindex: false
 ---
 # Política de Privacidade do Conkat
 
-*Em vigor desde 24 de dezembro de 2026*
+*Em vigor desde 25 de dezembro de 2026*
 
 O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Catarina e no Vale do Itapocu. Esta política explica quais dados usamos, para quê, com quem compartilhamos e como você exerce seus direitos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -24,11 +24,12 @@ O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Cat
 
 | Dado | Para quê | Onde fica |
 |---|---|---|
-| Código de instalação, criado pelo app | Impedir avaliação e denúncia repetidas e contar visitas aos anúncios | O original fica no aparelho. O servidor guarda só um código derivado dele (hash) |
-| Nota de 1 a 5 e, em nota abaixo de 3, o motivo escrito | Mostrar a nota média e analisar abusos | Servidor, sem o seu nome. Só a equipe vê o motivo |
+| Código de instalação, criado pelo app | Impedir avaliação e denúncia repetidas, conferir se você chamou o prestador antes de avaliar e contar visitas aos anúncios | O original fica no aparelho. O servidor guarda só um código derivado dele (hash) |
+| Nota de 1 a 5 e, se você quiser, um texto sobre como foi | Mostrar a nota média e analisar abusos | Servidor, sem o seu nome. Só a equipe vê o texto |
 | Denúncia (motivo e texto opcional) | Analisar o anúncio denunciado | Servidor, sem o seu nome |
-| Uso dos anúncios: exibição, abertura e toque em um contato | Mostrar números ao prestador | Servidor, ligado ao código derivado |
+| Uso dos anúncios: exibição, abertura e toque em um contato | Mostrar números ao prestador e, no toque em um contato, conferir quem pode avaliar | Servidor, ligado ao código derivado |
 | Cidade escolhida, favoritos, buscas e anúncios vistos | Seu uso do app | **Só no seu aparelho** |
+| Listas dos anúncios que você chamou e avaliou | Mostrar as estrelas só a quem chamou e evitar nota repetida | As listas ficam **só no seu aparelho**. O toque no contato e a nota também vão para o servidor, como nas linhas acima |
 | Localização | Sugerir a sua cidade | Só se você permitir. O Conkat **não recebe** a sua posição: quem a consulta é o serviço de localização do aparelho, da Apple ou do Google |
 | Endereço IP e dados técnicos da conexão | Segurança, limite de acessos e funcionamento | Servidores que hospedam o Conkat |
 
