@@ -69,7 +69,7 @@ export const FEATURES = {
 export const PRO = {
   kicker: 'Para quem presta serviço',
   title: 'Anuncie no Conkat. O cliente chama no seu WhatsApp.',
-  text: 'Apareça para quem procura o seu serviço em Joinville e região, com o seu preço, as suas fotos e as avaliações de quem já contratou você.',
+  text: 'Apareça para quem procura o seu serviço em Joinville e região, com o seu preço, as suas fotos e as avaliações de quem já chamou você.',
   // Condições, lidas como uma tabela: rótulo, valor e detalhe.
   terms: [
     { label: 'Primeiro anúncio', value: '14 dias sem custo', text: 'Contados a partir da aprovação.' },
