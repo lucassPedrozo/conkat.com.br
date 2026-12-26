@@ -9,7 +9,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test": "node --test src/lib/anuncio.test.js"
+    "test": "node --test src/lib/anuncio.test.js src/lib/tabela.test.js"
   },
   "dependencies": {
     "@fontsource-variable/inter": "5.2.8",
