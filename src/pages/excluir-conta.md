@@ -1,7 +1,8 @@
 ---
 layout: ../layouts/Legal.astro
 title: "Excluir conta"
-description: "Como pedir a exclusão da sua conta do Conkat."
+description: "Como excluir sua conta do Conkat pelo app ou por e-mail, o que é apagado, o que fica guardado e em quanto tempo."
+updated: "2026-12-24"
 noindex: false
 ---
 # Como excluir sua conta do Conkat

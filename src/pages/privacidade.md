@@ -1,12 +1,13 @@
 ---
 layout: ../layouts/Legal.astro
 title: "Política de Privacidade"
-description: "Quais dados o Conkat trata, para quê e como exercer seus direitos."
+description: "Quais dados o app e o site do Conkat tratam, para quê, com quem são compartilhados e como exercer seus direitos pela LGPD."
+updated: "2026-12-26"
 noindex: false
 ---
 # Política de Privacidade do Conkat
 
-*Em vigor desde 25 de dezembro de 2026*
+*Em vigor desde 26 de dezembro de 2026*
 
 O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Catarina e no Vale do Itapocu. Esta política explica quais dados usamos, para quê, com quem compartilhamos e como você exerce seus direitos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -31,7 +32,12 @@ O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Cat
 | Cidade escolhida, favoritos, buscas e anúncios vistos | Seu uso do app | **Só no seu aparelho** |
 | Listas dos anúncios que você chamou e avaliou | Mostrar as estrelas só a quem chamou e evitar nota repetida | As listas ficam **só no seu aparelho**. O toque no contato e a nota também vão para o servidor, como nas linhas acima |
 | Localização | Sugerir a sua cidade | Só se você permitir. O Conkat **não recebe** a sua posição: quem a consulta é o serviço de localização do aparelho, da Apple ou do Google |
+| E-mail que você enviar para contato@conkat.app, com o que você escrever nele | Responder você e, se pedir, avisar quando o cadastro de prestadores abrir | Caixa de e-mail de quem mantém o Conkat |
+| Visitas ao site conkat.app: página aberta, site de onde você veio, país, navegador, tipo de aparelho e tempo de carregamento | Saber quantas visitas o site recebe e se as páginas abrem rápido | Cloudflare, que hospeda o site |
+| Cookie `cf_clearance`, no site | Separar pessoas de robôs | No seu navegador, por até 1 ano. Quem lê é a Cloudflare |
 | Endereço IP e dados técnicos da conexão | Segurança, limite de acessos e funcionamento | Servidores que hospedam o Conkat |
+
+O site **não usa cookies de publicidade**. Você pode apagar os cookies quando quiser, nos ajustes do navegador.
 
 **Base legal:** legítimo interesse em operar o serviço e evitar abusos (art. 7º, IX). A localização depende da sua permissão, que você pode retirar nos ajustes do aparelho.
 
@@ -66,7 +72,7 @@ Usamos estas empresas para o Conkat funcionar. Elas tratam os dados só para iss
 |---|---|
 | Render | Hospedar o sistema |
 | TiDB Cloud (PingCAP) | Guardar o banco de dados |
-| Cloudflare | Hospedar o site e as fotos e proteger a rede |
+| Cloudflare | Hospedar o site e as fotos, medir as visitas do site e proteger a rede |
 | Resend | Enviar os e-mails do serviço |
 | Apple e Google | Distribuir o app e, se você permitir, descobrir a sua cidade |
 | Google, Apple e GitHub | Entrada na conta, se for oferecida e você usar |
@@ -104,7 +110,7 @@ Você pode pedir, sem custo:
 **Como pedir:**
 
 - **Corrigir os dados:** no app, tocando no seu perfil em *Conta*.
-- **Excluir a conta:** no app, em *Conta > Excluir minha conta*, ou pela [página de exclusão](https://conkat.app/excluir-conta), que explica o que é apagado e o que fica.
+- **Excluir a conta:** no app, em *Conta > Excluir minha conta*, ou pela [página de exclusão](https://conkat.app/excluir-conta/), que explica o que é apagado e o que fica.
 - **Outros pedidos:** contato@conkat.app. Respondemos em até **15 dias** e podemos pedir uma confirmação de que é você.
 
 Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.

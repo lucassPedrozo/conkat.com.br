@@ -1,14 +1,15 @@
 ---
 layout: ../layouts/Legal.astro
 title: "Termos de Uso"
-description: "Regras de uso do Conkat para visitantes e prestadores."
+description: "Regras de uso do Conkat para quem procura e para quem anuncia serviços: conta, anúncios, avaliações, crédito de uso e responsabilidades."
+updated: "2026-12-25"
 noindex: false
 ---
 # Termos de Uso do Conkat
 
 *Em vigor desde 25 de dezembro de 2026*
 
-Estes termos são o acordo entre você e o Conkat. Ao usar o aplicativo ou o site, você concorda com eles. Leia também a [Política de Privacidade](https://conkat.app/privacidade).
+Estes termos são o acordo entre você e o Conkat. Ao usar o aplicativo ou o site, você concorda com eles. Leia também a [Política de Privacidade](https://conkat.app/privacidade/).
 
 **Quem somos:** o Conkat é mantido por **Lucas Pedrozo Soares**, pessoa física, desenvolvedor autônomo em Joinville/SC. **Contato:** contato@conkat.app.
 
@@ -27,7 +28,7 @@ O Conkat é um espaço de **anúncios** de serviços locais. Ele **aproxima** qu
 - O anúncio só vai ao ar depois que a equipe **verifica** o cadastro.
 - O selo **Verificado** quer dizer que a equipe conferiu o cadastro do prestador. Ele **não é garantia** da qualidade do serviço.
 - Podemos suspender ou encerrar a conta que descumprir estes termos ou a lei. Se você discordar, escreva para contato@conkat.app: o caso será analisado de novo.
-- Você pode **excluir a conta** quando quiser, no app (*Conta > Excluir minha conta*) ou pela [página de exclusão](https://conkat.app/excluir-conta).
+- Você pode **excluir a conta** quando quiser, no app (*Conta > Excluir minha conta*) ou pela [página de exclusão](https://conkat.app/excluir-conta/).
 
 ## 4. Anúncios
 
