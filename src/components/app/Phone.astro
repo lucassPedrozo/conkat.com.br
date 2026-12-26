@@ -1,11 +1,12 @@
 ---
 // Moldura de celular com a tela do app. O conteúdo da tela vem pelo slot.
+// data-nosnippet: os anúncios desenhados são exemplos, e o Google não usa o texto deles no resultado.
 // --u é 1 ponto da tela do app (390 de largura): as telas usam as medidas de src/theme/tokens.ts do app.
 interface Props { class?: string; label: string }
 const { class: className = '', label } = Astro.props;
 ---
 <figure class={`phone ${className}`} aria-label={label}>
-  <div class="phone-screen">
+  <div class="phone-screen" data-nosnippet>
     <div class="phone-pattern" aria-hidden="true"></div>
     <div class="phone-status" aria-hidden="true">
       <span>9:41</span>
