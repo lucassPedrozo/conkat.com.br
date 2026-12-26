@@ -1,13 +1,18 @@
 // Texto do site. Cada frase foi conferida contra o app, a API e as notas do projeto
 // (ver figma/AUDITORIA-COPY.md). Para mudar o texto, mude só aqui.
 
-/** Troque para true quando o app estiver na App Store e no Google Play. */
-export const APP_LIVE = false;
+/**
+ * Troque para true quando o app estiver na App Store e no Google Play. Com true, o build para se faltar
+ * um endereço em STORE_LINKS ou um selo oficial em src/assets/lojas/ (ver "Lançamento" no README).
+ */
+export const APP_LIVE: boolean = false;
 
 export const STORE_LINKS = {
   appStore: '', // preencher no lançamento
   googlePlay: '',
 };
+
+export const CONTACT = 'contato@conkat.app';
 
 export const INSTAGRAM = {
   handle: '@conkat.app',
@@ -25,7 +30,7 @@ export const NAV = [
   { href: '#como-funciona', label: 'Como funciona' },
   { href: '#profissionais', label: 'Para profissionais' },
   { href: '#duvidas', label: 'Dúvidas' },
-  { href: '/apoie', label: 'Apoie o projeto' },
+  { href: '/apoie/', label: 'Apoie o projeto' },
 ];
 
 /** Cidades atendidas, na ordem da folha "Onde você procura?" do app. */
@@ -58,6 +63,7 @@ export const FEATURES = {
   kicker: 'O que o anúncio mostra',
   title: 'Antes de chamar, você já sabe.',
   text: 'Em vez de pedir indicação em grupo e torcer, você compara os anúncios com o que importa já à vista, antes da primeira mensagem.',
+  tip: 'Escolha um item para ver onde ele aparece no anúncio.',
   points: [
     { title: 'Como o profissional cobra', text: 'Valor fixo, a partir de, por hora, por dia ou a combinar.' },
     { title: 'Avaliações', text: 'Nota de 1 a 5 estrelas, com a média e o total. Anúncio sem nota aparece como ainda não avaliado.' },
@@ -76,16 +82,19 @@ export const PRO = {
     { label: 'Contato de cliente', value: 'R$ 0', text: 'Sem taxa por contato e sem comissão.' },
     { label: 'Pagamento', value: 'Direto com o cliente', text: 'O Conkat não intermedeia o pagamento.' },
   ],
-  caption: 'Tela Desempenho do app: quantas vezes o seu anúncio apareceu nas buscas e quantas pessoas o abriram.',
+  caption: 'Tela Desempenho do app: quantas vezes o seu anúncio apareceu nas buscas e quantas vezes foi aberto.',
   stepsTitle: 'Do cadastro ao anúncio no ar',
   steps: [
-    { title: 'Cadastro com CPF ou CNPJ', text: 'Confirme seu e-mail e envie o documento. A equipe confere antes do seu primeiro anúncio.' },
+    { title: 'Cadastro com CPF ou CNPJ', text: 'Confirme seu e-mail e peça a análise em Meus anúncios. A equipe confere o CPF ou CNPJ em até 2 dias úteis.' },
     { title: 'Anúncio em cinco etapas', text: 'Categoria, descrição, preço e área de atendimento, fotos e revisão final.' },
     { title: 'Revisão da equipe', text: 'Se algo precisar de ajuste, você recebe o motivo no app e reenvia.' },
     { title: 'No ar e crescendo', text: 'Acompanhe quantas vezes o anúncio apareceu e foi aberto. Impulsione para sair antes dos outros, com o aviso Patrocinado.' },
   ],
   cta: 'Começar a anunciar',
-  soon: 'O cadastro é feito pelo app, que chega em breve à App Store e ao Google Play.',
+  // Enquanto o app não está nas lojas: o botão abre um e-mail para CONTACT.
+  contact: 'Quero anunciar',
+  contactSubject: 'Quero anunciar no Conkat',
+  contactText: ['Escreva para', 'com o serviço que você presta e a sua cidade. Avisamos quando o cadastro abrir.'],
 } as const;
 
 export const FAQ_TITLE = 'Dúvidas frequentes';
@@ -94,7 +103,7 @@ export const FAQ = [
   ['O pagamento do serviço passa pelo Conkat?', 'Não. O Conkat não intermedeia pagamentos. Preço e forma de pagamento são combinados direto com o profissional.'],
   ['O Conkat garante o serviço?', 'Não. O Conkat confere o CPF ou CNPJ de quem anuncia e revisa cada anúncio antes de publicar, mas o serviço é contratado direto com o profissional. Use as avaliações para escolher e combine tudo pelo WhatsApp.'],
   ['Quem pode avaliar um anúncio?', 'Quem chamou o prestador pelo app nos últimos 90 dias, uma vez por aparelho. A avaliação é uma nota de 1 a 5 estrelas. O texto é opcional, e só a equipe do Conkat lê.'],
-  ['Quanto custa anunciar?', 'O primeiro anúncio fica 14 dias no ar sem custo, contados a partir da aprovação. Depois, a publicação é paga com o saldo da conta, e os planos aparecem no app. Por enquanto, o saldo é recarregado pela equipe do Conkat.'],
+  ['Quanto custa anunciar?', 'O primeiro anúncio fica 14 dias no ar sem custo, contados a partir da aprovação. Depois, a publicação usa crédito de uso. Hoje o Conkat não vende nada: quem concede o crédito é a equipe, como cortesia. O valor de cada plano aparece no app antes de você confirmar.'],
 ] as const;
 
 /** Aparece no fim das dúvidas enquanto o app não está nas lojas (APP_LIVE = false). */
@@ -116,9 +125,10 @@ export const FOOTER = {
   ],
   // Os links sem endereço não aparecem.
   links: [
-    { href: '/apoie', label: 'Apoie o projeto' },
-    { href: '/termos', label: 'Termos de uso' },
-    { href: '/privacidade', label: 'Política de privacidade' },
+    { href: '/apoie/', label: 'Apoie o projeto' },
+    { href: '/termos/', label: 'Termos de uso' },
+    { href: '/privacidade/', label: 'Política de privacidade' },
+    { href: '/excluir-conta/', label: 'Excluir conta' },
   ],
   regionTitle: 'Onde funciona',
   regionNote: 'e outras cidades do Norte de Santa Catarina',
@@ -144,6 +154,8 @@ export const LISTING_PAGE = {
   fallbackDescription: 'Anúncio de um profissional no Conkat.',
   verified: 'Verificado',
   open: 'Abrir no app',
+  know: 'Conhecer o Conkat',
+  have: 'Já tenho o app',
   soon: 'O Conkat chega em breve à App Store e ao Google Play. Acompanhe em',
   home: 'Ir para a página inicial',
   retry: 'Tentar de novo',

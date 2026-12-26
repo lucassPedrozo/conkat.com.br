@@ -74,9 +74,8 @@ function header() {
 
   // Link da seção visível (só os links para seções da página; "/apoie" é outra página)
   const links = [...el.querySelectorAll<HTMLAnchorElement>('.nav-link[href^="#"]')];
-  const sections = links
-    .map((a) => document.querySelector<HTMLElement>(a.getAttribute('href') || ''))
-    .filter((s): s is HTMLElement => !!s);
+  // Todas as seções, também as sem link: ao voltar ao topo, nenhum link fica marcado
+  const sections = [...document.querySelectorAll<HTMLElement>('main > section[id]')];
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -148,68 +147,50 @@ function howItWorks() {
 
 // ---------------------------------------------------------------------------
 // "Antes de chamar": cada item da lista acende a parte do anúncio com o mesmo número.
-// Na tela, os itens se acendem em sequência; o mouse sobre um item fixa o destaque nele.
+// Quando a seção aparece, o destaque passa pelos itens uma vez e para no primeiro. São 3 trocas em
+// menos de 5 segundos, o limite da WCAG 2.2.2 para movimento automático sem botão de pausa.
+// Mouse, toque ou teclado num item encerram a passagem e fixam o destaque nele.
 // ---------------------------------------------------------------------------
 function anatomy() {
   const root = document.querySelector<HTMLElement>('[data-anatomy]');
   if (!root) return;
   const points = [...root.querySelectorAll<HTMLElement>('[data-point]')];
   const parts = [...root.querySelectorAll<HTMLElement>('[data-part]')];
-  const grid = root.querySelector<HTMLElement>('.features-grid') ?? root;
-  const total = points.length;
-  const delay = 2600;
-  let current = 0;
-  let inside = false; // mouse em qualquer parte da seção (itens, celular ou o espaço entre eles)
-  let visible = false;
+  const delay = 1600;
   let timer = 0;
+  let touched = false;
   const set = (n: number) => {
-    if (n === current) return;
-    current = n;
-    points.forEach((p) => p.classList.toggle('is-active', Number(p.dataset.point) === n));
+    points.forEach((p) => {
+      const on = Number(p.dataset.point) === n;
+      p.classList.toggle('is-active', on);
+      p.querySelector('button')?.setAttribute('aria-pressed', String(on));
+    });
     parts.forEach((p) => p.classList.toggle('is-active', Number(p.dataset.part) === n));
+  };
+  const choose = (el: HTMLElement) => {
+    touched = true;
+    window.clearTimeout(timer);
+    set(Number(el.dataset.point ?? el.dataset.part));
   };
   set(1);
 
-  // Ciclo automático: só anda com a seção na tela e o mouse fora dela. Cada retomada
-  // espera o intervalo inteiro, para o destaque nunca pular logo depois do mouse sair.
-  const auto = !reduceMotion && 'IntersectionObserver' in window;
-  const stop = () => window.clearTimeout(timer);
-  const schedule = () => {
-    stop();
-    if (!auto || !visible || inside) return;
-    timer = window.setTimeout(() => {
-      if (!document.hidden) set((current % total) + 1);
-      schedule();
-    }, delay);
-  };
-
-  // O destaque segue o mouse e fica no último item apontado (sem apagar nos espaços entre eles)
+  // O destaque segue o mouse e fica no último item apontado (sem apagar nos espaços entre eles).
+  // O clique vale para o toque e para o Enter no botão do item.
   for (const el of [...points, ...parts]) {
     el.addEventListener('pointerenter', (e) => {
-      if (e.pointerType === 'mouse') set(Number(el.dataset.point ?? el.dataset.part));
+      if (e.pointerType === 'mouse') choose(el);
     });
-    // Toque: o item tocado acende e o ciclo recomeça a contar a partir dele
-    el.addEventListener('click', () => {
-      set(Number(el.dataset.point ?? el.dataset.part));
-      schedule();
-    });
+    el.addEventListener('click', () => choose(el));
   }
-  grid.addEventListener('pointerenter', (e) => {
-    if (e.pointerType !== 'mouse') return;
-    inside = true;
-    stop();
-  });
-  grid.addEventListener('pointerleave', (e) => {
-    if (e.pointerType !== 'mouse') return;
-    inside = false;
-    schedule();
-  });
 
-  if (!auto) return;
-  new IntersectionObserver((entries) => {
-    visible = entries[0].isIntersecting;
-    schedule();
-  }, { threshold: 0.4 }).observe(root);
+  if (reduceMotion) return;
+  const play = (n: number) => {
+    timer = window.setTimeout(() => {
+      set(n > points.length ? 1 : n);
+      if (n <= points.length) play(n + 1);
+    }, delay);
+  };
+  once(root, () => { if (!touched) play(2); }, 0.4);
 }
 
 // ---------------------------------------------------------------------------
