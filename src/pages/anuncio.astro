@@ -1,6 +1,6 @@
 ---
 // Molde da página do anúncio compartilhado. Quem preenche é functions/anuncio/[id].js, em /anuncio/<id>.
-// Aberto sem id (/anuncio/) nenhum estado aparece, só a logo com o link para a página inicial.
+// Aberto sem id (/anuncio/), functions/anuncio/index.js leva para a página inicial.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import StoreBadges from '../components/StoreBadges.astro';
@@ -19,8 +19,18 @@ import { APP_LIVE, INSTAGRAM, LISTING_PAGE as T } from '../lib/content';
       <p class="by"><strong data-field="advertiser"></strong><span class="verified" data-field="verified">{T.verified}</span></p>
       <p class="description" data-field="description"></p>
       <div class="cta">
-        <a class="btn btn-primary" data-field="open" href="/">{T.open}</a>
-        {APP_LIVE ? <StoreBadges /> : <p class="muted">{T.soon} <a class="link" href={INSTAGRAM.url} rel="noopener">{INSTAGRAM.handle}</a>.</p>}
+        {APP_LIVE ? (
+          <>
+            <a class="btn btn-primary" data-field="open" href="/">{T.open}</a>
+            <StoreBadges />
+          </>
+        ) : (
+          <>
+            <p class="note">{T.soon} <a class="link" href={INSTAGRAM.url} rel="noopener">{INSTAGRAM.handle}</a>.</p>
+            <a class="btn btn-primary" href="/">{T.know}</a>
+            <a class="btn btn-quiet" data-field="open" href="/">{T.have}</a>
+          </>
+        )}
       </div>
     </article>
 
@@ -51,7 +61,8 @@ import { APP_LIVE, INSTAGRAM, LISTING_PAGE as T } from '../lib/content';
   .verified { background: var(--primary-soft); color: var(--primary-strong); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.85rem; font-weight: 600; }
   .description { margin-top: 1.25rem; white-space: pre-line; overflow-wrap: anywhere; }
   .cta { display: grid; gap: 1rem; margin-top: 2rem; }
-  .link { color: var(--primary); font-weight: 600; }
+  .note { background: var(--primary-soft); color: var(--ink); border-radius: 20px; padding: 1rem 1.15rem; font-size: 0.97rem; }
+  .link { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   section { display: grid; justify-items: start; gap: 1rem; padding-top: 3rem; }
   [hidden] { display: none; }
 </style>

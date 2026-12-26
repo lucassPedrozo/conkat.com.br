@@ -3,6 +3,8 @@
 import { isListingId, toView } from '../../src/lib/anuncio.js';
 
 const API = 'https://api.conkat.app';
+/** O endereço oficial é sempre este, mesmo se a página abrir por www ou pages.dev. */
+const SITE = 'https://conkat.app';
 const TIMEOUT_MS = 8000;
 
 /** `{ listing }`, `{ status: 404 }` (saiu do ar) ou `{ status: 503 }` (a API não respondeu). */
@@ -44,7 +46,7 @@ export async function onRequestGet({ params, request, env }) {
 
   const view = toView(result.listing);
   const title = `${view.title} — Conkat`;
-  const link = `${url.origin}/anuncio/${params.id}`;
+  const link = `${SITE}/anuncio/${params.id}`;
   const rewriter = new HTMLRewriter()
     .on('title', text(title))
     .on('meta[name="description"], meta[property="og:description"]', attr('content', view.preview))
@@ -71,3 +73,6 @@ export async function onRequestGet({ params, request, env }) {
   }
   return rewriter.transform(new Response(template.body, { status: 200, headers }));
 }
+
+// Robôs de prévia e verificadores de link perguntam com HEAD antes de abrir. A resposta é a mesma, sem o corpo.
+export const onRequestHead = onRequestGet;
