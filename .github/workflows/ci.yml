@@ -1,8 +1,7 @@
 name: CI
 
-# O site ainda não tem `main`: a branch padrão do repositório é a do trabalho
-# inicial. O CI roda em qualquer push e em pull requests, até a branch principal
-# ser definida.
+# Roda em qualquer push e em pull requests. A `main` é a branch publicada: a Cloudflare
+# gera o site a cada push nela.
 on:
   push:
   pull_request:

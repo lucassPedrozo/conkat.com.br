@@ -4,12 +4,12 @@
 import Logo from './Logo.astro';
 import StoreBadges from './StoreBadges.astro';
 import Icon from './Icon.astro';
-import { FOOTER, APP_LIVE, DOWNLOAD, INSTAGRAM, CITIES } from '../lib/content';
+import { FOOTER, APP_LIVE, DOWNLOAD, INSTAGRAM, CITIES, CONTACT } from '../lib/content';
 const links = FOOTER.links.filter((l) => l.href);
 ---
 <footer class="footer on-dark">
   <div class="container">
-    <section class="f-cta" aria-labelledby="f-cta-title">
+    <section class="f-cta" id="baixar" aria-labelledby="f-cta-title">
       <div>
         <h2 id="f-cta-title">{APP_LIVE ? DOWNLOAD.title : FOOTER.cta.title}<span class="cur" aria-hidden="true"></span></h2>
         <p>{APP_LIVE ? DOWNLOAD.text : FOOTER.cta.text}</p>
@@ -35,6 +35,7 @@ const links = FOOTER.links.filter((l) => l.href);
       <div class="f-col">
         <h2>Conkat</h2>
         <ul>
+          <li><!--email_off--><a href={`mailto:${CONTACT}`}>{CONTACT}</a><!--/email_off--></li>
           <li><a href={INSTAGRAM.url} rel="noopener" target="_blank">Instagram {INSTAGRAM.handle}</a></li>
           {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
         </ul>

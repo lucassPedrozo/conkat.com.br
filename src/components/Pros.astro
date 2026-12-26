@@ -2,10 +2,9 @@
 // "Para profissionais": a proposta, as condições lidas como uma tabela (sem números
 // decorativos) e a tela real de Desempenho do app no lugar de foto. Abaixo, o caminho do
 // cadastro até o anúncio no ar, em quatro passos.
-import Icon from './Icon.astro';
 import Phone from './app/Phone.astro';
 import PerformanceScreen from './app/PerformanceScreen.astro';
-import { PRO, APP_LIVE } from '../lib/content';
+import { PRO, APP_LIVE, CONTACT } from '../lib/content';
 ---
 <section class="pros" id="profissionais" aria-labelledby="pros-title">
   <div class="container">
@@ -25,8 +24,15 @@ import { PRO, APP_LIVE } from '../lib/content';
         </dl>
 
         {APP_LIVE
-          ? <a class="btn btn-primary" href="#">{PRO.cta}</a>
-          : <p class="pros-soon"><Icon name="clock" size={18} />{PRO.soon}</p>}
+          ? <a class="btn btn-primary" href="#baixar">{PRO.cta}</a>
+          : (
+            <div class="pros-contact">
+              <!--email_off-->
+              <a class="btn btn-primary" href={`mailto:${CONTACT}?subject=${encodeURIComponent(PRO.contactSubject)}`}>{PRO.contact}</a>
+              <p>{PRO.contactText[0]} <strong>{CONTACT}</strong> {PRO.contactText[1]}</p>
+              <!--/email_off-->
+            </div>
+          )}
       </div>
 
       <figure class="pros-media" data-chart>
@@ -123,17 +129,15 @@ import { PRO, APP_LIVE } from '../lib/content';
     font-size: 0.92rem;
     color: var(--text-muted);
   }
-  .pros-soon {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    margin-top: 1.75rem;
+  .pros-contact p {
+    margin-top: 0.9rem;
+    max-width: 30rem;
     color: var(--text-muted);
     font-size: 0.95rem;
   }
-  .pros-soon :global(.icon) {
-    flex: none;
-    color: var(--primary);
+  .pros-contact strong {
+    font-weight: 600;
+    color: var(--ink);
   }
   .pros-copy .btn {
     margin-top: 1.75rem;

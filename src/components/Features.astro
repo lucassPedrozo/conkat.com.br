@@ -1,8 +1,8 @@
 ---
 // "O que você vê antes de chamar": a tela do anúncio no app, no mesmo celular do resto do
 // site, com marcadores numerados. Ao lado, os itens em linhas (como a tabela de condições
-// de "Para profissionais"). Enquanto a seção está na tela, os itens se acendem um a um;
-// passar o mouse num item (ou na parte do anúncio) fixa o destaque nele.
+// de "Para profissionais"). Quando a seção entra na tela, os itens se acendem uma vez, um a um,
+// e param no primeiro. Mouse, toque ou teclado num item fixam o destaque nele.
 import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
 import Phone from './app/Phone.astro';
@@ -52,12 +52,13 @@ import encanador from '../assets/photos/encanador.jpg';
     </div>
 
     <div class="f-list">
+      <p class="tip">{FEATURES.tip}</p>
       <ol class="points" role="list">
         {FEATURES.points.map((p, i) => (
           <li data-point={i + 1}>
             <span class="n" aria-hidden="true">{i + 1}</span>
             <div>
-              <h3>{p.title}</h3>
+              <h3><button type="button" class="point-btn">{p.title}</button></h3>
               <p>{p.text}</p>
             </div>
           </li>
@@ -123,10 +124,21 @@ import encanador from '../assets/photos/encanador.jpg';
     color: var(--text-muted);
   }
 
+  /* Sem JavaScript o destaque não existe, e a dica some */
+  .tip {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-muted);
+  }
+  :global(html:not(.js)) .tip {
+    display: none;
+  }
+
   /* Itens: linhas finas, sem cards */
   .points {
     max-width: 36rem;
-    margin: 2.25rem 0 0;
+    margin: 0.75rem 0 0;
     padding: 0;
     list-style: none;
     border-top: 1px solid var(--border-strong);
@@ -137,7 +149,21 @@ import encanador from '../assets/photos/encanador.jpg';
     gap: 1rem;
     padding: 1.15rem 0;
     border-bottom: 1px solid var(--border-strong);
-    cursor: default;
+    cursor: pointer;
+    transition:
+      background-color var(--t-slow) var(--ease-out),
+      box-shadow var(--t-slow) var(--ease-out);
+  }
+  .points li.is-active {
+    background: var(--accent-soft);
+    box-shadow: -14px 0 0 var(--accent-soft), 14px 0 0 var(--accent-soft);
+  }
+  .point-btn {
+    padding: 0;
+    border: 0;
+    background: none;
+    letter-spacing: inherit;
+    text-align: left;
   }
   .n {
     display: grid;
@@ -401,8 +427,10 @@ import encanador from '../assets/photos/encanador.jpg';
       grid-template-rows: auto;
       row-gap: 2.75rem;
     }
-    .points {
+    .tip {
       margin-top: 0;
+    }
+    .points {
       max-width: none;
     }
   }
