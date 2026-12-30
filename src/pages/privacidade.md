@@ -2,12 +2,12 @@
 layout: ../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o app e o site do Conkat tratam, para quê, com quem são compartilhados e como exercer seus direitos pela LGPD."
-updated: "2026-12-26"
+updated: "2026-12-30"
 noindex: false
 ---
 # Política de Privacidade do Conkat
 
-*Em vigor desde 26 de dezembro de 2026*
+*Em vigor desde 30 de dezembro de 2026*
 
 O Conkat ajuda pessoas a encontrar prestadores de serviço no Norte de Santa Catarina e no Vale do Itapocu. Esta política explica quais dados usamos, para quê, com quem compartilhamos e como você exerce seus direitos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).
 
@@ -56,7 +56,7 @@ O site **não usa cookies de publicidade**. Você pode apagar os cookies quando 
 
 Nome, e-mail, telefone e CPF ou CNPJ são obrigatórios para anunciar. Sem eles, não dá para criar a conta.
 
-Se o app oferecer entrada com Google, Apple ou GitHub e você usar, recebemos desse serviço o seu identificador e o e-mail confirmado.
+Se o app oferecer entrada com Google, Apple ou GitHub e você usar, recebemos desse serviço o seu identificador, o e-mail confirmado e, quando ele informar, o seu nome. Usamos esses dados só para você entrar na conta e para adiantar o cadastro, em que você pode mudar o nome. O Google também envia o link da sua foto de perfil, que não guardamos. Nunca recebemos a sua senha nesses serviços.
 
 **O que o público vê:** o anúncio, o nome de exibição, a foto de perfil, a bio, os contatos que você colocar no anúncio, a nota média e o selo de verificado. Quem abre o link de um anúncio em conkat.app também vê o anúncio, sem os contatos. **O CPF ou CNPJ e o e-mail e o telefone da conta não são mostrados**, a menos que você mesmo use esse e-mail ou telefone como contato do anúncio.
 
