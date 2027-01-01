@@ -16,6 +16,7 @@ import { APP_LIVE, INSTAGRAM, LISTING_PAGE as T } from '../lib/content';
       <h1 data-field="title"></h1>
       <p class="price" data-field="price"></p>
       <p class="muted" data-field="place"></p>
+      <p class="reach" data-field="reach"></p>
       <p class="by"><strong data-field="advertiser"></strong><span class="verified" data-field="verified">{T.verified}</span></p>
       <p class="description" data-field="description"></p>
       <div class="cta">
@@ -57,6 +58,7 @@ import { APP_LIVE, INSTAGRAM, LISTING_PAGE as T } from '../lib/content';
   h1 { font-size: var(--step-h1); letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); margin-block: 0.25rem 0.75rem; overflow-wrap: anywhere; }
   .price { color: var(--primary); font-weight: 600; font-size: 1.2rem; }
   .muted { color: var(--text-muted); }
+  .reach { color: var(--primary); font-weight: 600; }
   .by { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.25rem; }
   .verified { background: var(--primary-soft); color: var(--primary-strong); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.85rem; font-weight: 600; }
   .description { margin-top: 1.25rem; white-space: pre-line; overflow-wrap: anywhere; }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { excerpt, isListingId, priceLabel, toView } from './anuncio.js';
+import { excerpt, isListingId, priceLabel, reachLabel, toView } from './anuncio.js';
 
 test('só aceita id no formato da API', () => {
   assert.equal(isListingId('01a29b2c-9123-749a-8eb1-8a9096b28a91'), true);
@@ -10,10 +10,16 @@ test('só aceita id no formato da API', () => {
 
 test('preço com os mesmos textos do app', () => {
   assert.equal(priceLabel('starting_from', '80.00'), 'a partir de R$ 80');
-  assert.equal(priceLabel('fixed', '1234.50'), 'R$ 1.234,50');
+  assert.equal(priceLabel('fixed', '1234.50'), 'R$ 1.234,50, preço fechado');
   assert.equal(priceLabel('hourly', '60.00'), 'R$ 60 por hora');
   assert.equal(priceLabel('daily', '300.00'), 'R$ 300 por dia');
   assert.equal(priceLabel('negotiable', null), 'Preço a combinar');
+});
+
+test('até onde atende, com os mesmos textos do app', () => {
+  assert.equal(reachLabel({ servesWholeCity: true, attendsEmergencies: true }), 'Cidade toda · Atende emergência');
+  assert.equal(reachLabel({ servesWholeCity: false, attendsEmergencies: true }), 'Atende emergência');
+  assert.equal(reachLabel({}), '');
 });
 
 test('resumo corta em palavra inteira', () => {

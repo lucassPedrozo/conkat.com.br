@@ -15,8 +15,13 @@ export function priceLabel(type, amount) {
   if (type === 'starting_from') return `a partir de ${money}`;
   if (type === 'hourly') return `${money} por hora`;
   if (type === 'daily') return `${money} por dia`;
+  if (type === 'fixed') return `${money}, preço fechado`;
   return money;
 }
+
+/** "Cidade toda · Atende emergência", como no card do app. Vazio quando o prestador não marcou nada. */
+export const reachLabel = (listing) =>
+  [listing.servesWholeCity && 'Cidade toda', listing.attendsEmergencies && 'Atende emergência'].filter(Boolean).join(' · ');
 
 /** Corta em palavra inteira, para a prévia do link. */
 export function excerpt(text, max = 160) {
@@ -42,6 +47,7 @@ export function toView(listing) {
     category: listing.primaryCategory?.name ?? '',
     price,
     place,
+    reach: reachLabel(listing),
     advertiser: listing.advertiser?.displayName ?? '',
     verified: Boolean(listing.advertiser?.isVerified),
     description: listing.description ?? '',
