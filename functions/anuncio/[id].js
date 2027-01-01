@@ -58,6 +58,7 @@ export async function onRequestGet({ params, request, env }) {
     .on('[data-field="title"]', text(view.title))
     .on('[data-field="price"]', text(view.price))
     .on('[data-field="place"]', text(view.place))
+    .on('[data-field="reach"]', text(view.reach))
     .on('[data-field="advertiser"]', text(view.advertiser))
     .on('[data-field="description"]', text(view.description))
     .on('[data-field="open"]', attr('href', `conkat://service/${params.id}`));
